@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Trip Builder | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Design a personalized family, couple, senior-citizen or corporate tour with live budget estimate and Pure Veg & Jain dining." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="custom">
+  <div id="sharedTopHeader"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge badge--gold">Tailor-Made Holidays</span>
+      <h1>Custom Family, Couple &amp; Corporate Trip Builder</h1>
+      <p>Adjust nights, group size, and hotel/dining tier to see an instant budget range and export to WhatsApp.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <form id="customPageForm" class="detail-box" style="max-width:920px;margin-inline:auto;display:flex;flex-direction:column;gap:18px;">
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="cpStyle">Trip Style</label>
+            <select id="cpStyle" class="input-ctl">
+              <option value="Family Holiday">Family Holiday</option>
+              <option value="Couple / Honeymoon">Couple / Honeymoon</option>
+              <option value="Senior Citizen Yatra">Senior Citizen Yatra</option>
+              <option value="Corporate / Group Tour">Corporate / Group Tour</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="cpDest">Preferred Destination</label>
+            <input type="text" id="cpDest" class="input-ctl" value="Himachal / Somnath-Dwarka / Bali" required />
+          </div>
+        </div>
+
+        <div class="form-grid-3">
+          <div class="form-field">
+            <label for="cpDep">Departure City</label>
+            <select id="cpDep" class="input-ctl">
+              <option value="Ex-Vadodara">Ex-Vadodara</option>
+              <option value="Ex-Ahmedabad">Ex-Ahmedabad</option>
+              <option value="Ex-Veraval">Ex-Veraval</option>
+              <option value="Ex-Delhi">Ex-Delhi</option>
+              <option value="Ex-Surat / Mumbai">Ex-Surat / Mumbai</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="cpNights">Duration (<span id="cpNightsTxt">5N / 6D</span>)</label>
+            <input type="range" id="cpNights" min="2" max="14" value="5" style="accent-color:var(--sapphire);margin-top:8px;" />
+          </div>
+          <div class="form-field">
+            <label for="cpPax">Number of Travelers</label>
+            <input type="number" id="cpPax" class="input-ctl" min="1" max="80" value="4" required />
+          </div>
+        </div>
+
+        <div>
+          <label style="display:block;font-size:0.78rem;font-weight:700;color:var(--navy);margin-bottom:8px;">Hotel &amp; Meal Tier</label>
+          <div class="tier-cards">
+            <label class="tier-label">
+              <input type="radio" name="cpTier" value="budget" />
+              <span class="tier-box"><strong>Budget Deluxe + Pure Veg</strong><br /><small style="color:var(--muted);">Clean stays, breakfast &amp; dinner</small></span>
+            </label>
+            <label class="tier-label">
+              <input type="radio" name="cpTier" value="premium" checked />
+              <span class="tier-box"><strong>3★ / 4★ + Pure Veg / Jain</strong><br /><small style="color:var(--muted);">Handpicked resorts &amp; Jain dining</small></span>
+            </label>
+            <label class="tier-label">
+              <input type="radio" name="cpTier" value="luxury" />
+              <span class="tier-box"><strong>Luxury Heritage &amp; 5★</strong><br /><small style="color:var(--muted);">5★ properties &amp; Innova Crysta</small></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="cpName">Your Name</label>
+            <input type="text" id="cpName" class="input-ctl" placeholder="e.g., Dharmesh Patel" required />
+          </div>
+          <div class="form-field">
+            <label for="cpPhone">WhatsApp / Mobile Number</label>
+            <input type="tel" id="cpPhone" class="input-ctl" placeholder="+91 98XXX XXXXX" required />
+          </div>
+        </div>
+
+        <div class="estimate-banner">
+          <div>
+            <span style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--gold-bright);">Live Estimated Budget Range</span>
+            <div id="cpRange" style="font-family:var(--font-display);font-size:1.7rem;font-weight:700;">₹58,000 – ₹72,000</div>
+            <div id="cpPerPax" style="font-size:0.8rem;opacity:0.85;"></div>
+          </div>
+          <span class="badge badge--gold">Transparent Quote</span>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="submit" class="btn btn--primary btn--lg">Submit Custom Request</button>
+          <button type="button" class="btn btn--whatsapp btn--lg" id="cpWaBtn">Export Estimate to WhatsApp</button>
+        </div>
+
+        <div class="ref-alert" id="cpFeedback" hidden></div>
+      </form>
+    </div>
+  </main>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article | Mojilo Travel Blog</title>
+  <meta name="description" content="Complete destination guide, packing checklist, Pure Veg & Jain travel tips by Mojilo Travels & Tours." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="blog">
+  <div id="sharedTopHeader"></div>
+
+  <main class="container" style="padding-bottom:52px;">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="./index.html">Home</a><span>/</span>
+      <a href="./blog.html">Travel Blog</a><span>/</span>
+      <strong id="blogDetailCrumb" style="color:var(--navy);">Article</strong>
+    </nav>
+
+    <div class="blog-detail-layout">
+      <!-- Left Main Full Article Column -->
+      <article class="detail-box" id="blogDetailMain" style="padding:26px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="badge badge--soft-blue" id="bdCategory">Travel Guide</span>
+            <span style="font-size:0.8rem;color:var(--muted);font-weight:600;" id="bdMeta">Date • Read Time</span>
+          </div>
+          <span style="font-size:0.78rem;font-weight:700;color:var(--sapphire);" id="bdAuthor">By Mojilo Team</span>
+        </div>
+
+        <h1 id="bdTitle" style="margin:0 0 10px;font-family:var(--font-display);font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.22;color:var(--navy);">Loading Article...</h1>
+        <p id="bdExcerpt" style="margin:0 0 18px;font-size:1rem;color:var(--muted);line-height:1.55;"></p>
+
+        <img id="bdImage" src="" alt="" class="blog-detail-cover" />
+
+        <div class="blog-detail-prose" id="bdBody"></div>
+
+        <div class="blog-takeaways" id="bdTakeawaysWrap">
+          <h3>Key Travel Takeaways</h3>
+          <ul id="bdTakeaways"></ul>
+        </div>
+
+        <div class="blog-related-tour" id="bdRelatedTourWrap" hidden>
+          <img id="bdRelTourImg" src="" alt="" />
+          <div>
+            <span class="badge badge--gold">Recommended Tour Package</span>
+            <h3 id="bdRelTourTitle" style="margin:4px 0 2px;font-family:var(--font-display);font-size:1rem;color:var(--navy);"></h3>
+            <p id="bdRelTourMeta" style="margin:0;font-size:0.8rem;color:var(--muted);"></p>
+          </div>
+          <a href="./tours.html" id="bdRelTourLink" class="btn btn--primary btn--sm">View Tour →</a>
+        </div>
+
+        <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <a href="./blog.html" class="btn btn--outline btn--sm">← Back to All Articles</a>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="./tours.html" class="btn btn--primary btn--sm">Browse Tours</a>
+            <a href="./custom-trip.html" class="btn btn--gold btn--sm">Plan Custom Trip</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Right Sticky Sidebar -->
+      <aside class="blog-detail-sidebar" aria-label="Plan Your Journey">
+        <div class="blog-detail-sticky">
+          <div class="detail-box" style="background:linear-gradient(135deg,#10233e,#1b4d8e);color:#fff;">
+            <span class="badge badge--gold">5.0 ★ Rated Experts</span>
+            <h2 style="margin:10px 0 6px;color:#fff;font-size:1.15rem;">Plan This Route With Mojilo</h2>
+            <p style="margin:0 0 14px;font-size:0.84rem;opacity:0.88;">Get Pure Veg &amp; Jain dining, vetted hotels, and Vadodara / Ahmedabad / Veraval departures tailored for your family.</p>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <a href="https://wa.me/919537035333" id="bdWaBtn" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--full">Ask Planner on WhatsApp</a>
+              <a href="tel:+919537035333" class="btn btn--gold btn--full">Call +91 95370 35333</a>
+            </div>
+          </div>
+
+          <div class="detail-box">
+            <h2 style="margin:0 0 12px;font-size:1rem;">Latest Travel Guides</h2>
+            <div id="bdSidebarLinks" style="display:flex;flex-direction:column;gap:10px;"></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- More Articles Section -->
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Keep Reading</span>
+          <h2 class="section-title">More Articles From Mojilo Blog</h2>
+        </div>
+        <a href="./blog.html" class="btn btn--outline btn--sm">All Articles →</a>
+      </div>
+      <div class="grid-3" id="relatedBlogsGrid"></div>
+    </section>
+  </main>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

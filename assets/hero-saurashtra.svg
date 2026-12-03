@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" role="img" aria-label="Golden Hour Saurashtra Coast and Dwarka Somnath">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#0A2246"/>
+      <stop offset="48%" stop-color="#1A5499"/>
+      <stop offset="82%" stop-color="#D99844"/>
+      <stop offset="100%" stop-color="#FBE2AE"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.68" cy="0.52" r="0.32">
+      <stop offset="0%" stop-color="#FFF7DC"/>
+      <stop offset="42%" stop-color="#E5B54F" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E5B54F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#194F8C"/>
+      <stop offset="100%" stop-color="#06172F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="800" fill="url(#sky)"/>
+  <rect width="1600" height="800" fill="url(#sun)"/>
+  <circle cx="1090" cy="415" r="95" fill="#FFF3C6" opacity="0.9"/>
+  <rect y="510" width="1600" height="290" fill="url(#ocean)"/>
+  <g fill="#F8D98E" opacity="0.38">
+    <rect x="990" y="532" width="210" height="5" rx="2.5"/>
+    <rect x="955" y="556" width="275" height="5" rx="2.5"/>
+    <rect x="1020" y="582" width="145" height="4" rx="2"/>
+    <rect x="1045" y="610" width="95" height="3.5" rx="1.75"/>
+  </g>
+  <path d="M0,535 L780,535 C720,625 650,700 580,800 L0,800 Z" fill="#0A1E3B"/>
+  <g fill="#C98F39">
+    <rect x="170" y="455" width="490" height="82" rx="4"/>
+    <path d="M210,455 L235,368 L272,332 L310,368 L335,455 Z"/>
+    <path d="M332,455 L362,340 L405,295 L448,340 L478,455 Z"/>
+    <path d="M475,455 L506,275 L542,175 L572,120 L602,175 L638,275 L668,455 Z"/>
+    <rect x="569" y="68" width="6" height="56" fill="#FFF3C6"/>
+    <path d="M575,70 L660,86 L575,104 Z" fill="#E5B54F"/>
+  </g>
+  <path d="M0,740 Q320,710 640,742 T1280,736 L1600,744 L1600,800 L0,800 Z" fill="#134580" opacity="0.35"/>
+</svg>

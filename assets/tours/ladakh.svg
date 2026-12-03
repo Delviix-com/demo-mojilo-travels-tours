@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Leh Ladakh Pangong Tso Turquoise Lake">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#072859"/>
+      <stop offset="65%" stop-color="#2876C4"/>
+      <stop offset="100%" stop-color="#CDE4F7"/>
+    </linearGradient>
+    <linearGradient id="pangong" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#25A3C8"/>
+      <stop offset="55%" stop-color="#0D639B"/>
+      <stop offset="100%" stop-color="#072D5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="295" fill="url(#sky)"/>
+  <path d="M0,295 L130,155 L270,220 L430,120 L585,205 L710,145 L800,200 L800,295 Z" fill="#9E8264"/>
+  <path d="M130,155 L175,200 L95,215 Z M430,120 L482,185 L395,198 Z M710,145 L752,190 L675,200 Z" fill="#FFFFFF" opacity="0.88"/>
+  <rect y="295" width="800" height="205" fill="url(#pangong)"/>
+  <path d="M0,415 Q260,375 560,425 L800,395 L800,500 L0,500 Z" fill="#C4B093"/>
+  <!-- Prayer flags string -->
+  <path d="M40,265 Q240,340 440,315" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+  <g>
+    <rect x="115" y="288" width="16" height="12" fill="#1D67BD"/>
+    <rect x="155" y="301" width="16" height="12" fill="#FFFFFF"/>
+    <rect x="195" y="310" width="16" height="12" fill="#D94545"/>
+    <rect x="235" y="315" width="16" height="12" fill="#189D4E"/>
+    <rect x="275" y="317" width="16" height="12" fill="#E5B54F"/>
+  </g>
+</svg>

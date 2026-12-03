@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Phuket Krabi and Phi Phi Islands Thailand">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17619C"/>
+      <stop offset="70%" stop-color="#7FD0E8"/>
+      <stop offset="100%" stop-color="#FFF2CC"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16A6B5"/>
+      <stop offset="55%" stop-color="#0E6F8C"/>
+      <stop offset="100%" stop-color="#07344E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="295" fill="url(#sky)"/>
+  <!-- Limestone karst cliffs -->
+  <path d="M35,295 L55,135 Q95,95 145,130 L175,295 Z" fill="#2A5E4E"/>
+  <path d="M510,295 L545,105 Q605,75 660,120 L710,295 Z" fill="#1F4E42"/>
+  <path d="M680,295 L710,165 Q755,140 795,180 L800,295 Z" fill="#2A5E4E"/>
+  <rect y="295" width="800" height="205" fill="url(#sea)"/>
+  <!-- Golden sandy cove -->
+  <path d="M0,420 Q220,385 450,435 L0,500 Z" fill="#F2D29B"/>
+  <!-- Longtail Boat -->
+  <g transform="translate(270, 355)">
+    <path d="M0,22 Q95,46 195,10 L175,34 Q90,52 18,34 Z" fill="#593518"/>
+    <path d="M55,18 L145,18 L135,2 L65,2 Z" fill="#C89027"/>
+    <line x1="175" y1="8" x2="215" y2="-18" stroke="#E5B54F" stroke-width="4"/>
+  </g>
+</svg>

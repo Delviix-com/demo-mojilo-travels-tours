@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Great Rann of Kutch White Desert Sunset">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17386B"/>
+      <stop offset="52%" stop-color="#D1785B"/>
+      <stop offset="86%" stop-color="#F2B86B"/>
+      <stop offset="100%" stop-color="#FCE7BD"/>
+    </linearGradient>
+    <linearGradient id="salt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F3EA"/>
+      <stop offset="55%" stop-color="#E6EBF2"/>
+      <stop offset="100%" stop-color="#B9C8DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#sky)"/>
+  <circle cx="400" cy="245" r="54" fill="#FFF3CE" opacity="0.92"/>
+  <path d="M0,310 Q180,275 360,305 T800,295 L800,310 Z" fill="#6D4B63" opacity="0.35"/>
+  <rect y="310" width="800" height="190" fill="url(#salt)"/>
+  <!-- Hexagonal salt crust lines -->
+  <g stroke="#CBD6E6" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M0,370 L160,350 L320,375 L480,348 L640,372 L800,352"/>
+    <path d="M0,435 L200,415 L400,445 L600,412 L800,438"/>
+  </g>
+  <!-- Rann Utsav Luxury Tents -->
+  <g fill="#FFFFFF" stroke="#C89027" stroke-width="2">
+    <path d="M95,310 L135,268 L175,310 Z"/>
+    <path d="M185,310 L225,268 L265,310 Z"/>
+    <path d="M565,310 L605,268 L645,310 Z"/>
+    <path d="M655,310 L695,268 L735,310 Z"/>
+  </g>
+  <!-- Camel & guide silhouette -->
+  <g fill="#22314A" transform="translate(360, 290)">
+    <path d="M22,22 L24,42 M32,22 L34,42 M54,22 L56,42 M64,22 L66,42" stroke="#22314A" stroke-width="3"/>
+    <path d="M18,22 Q34,0 52,18 Q68,14 76,22 Q68,30 48,30 L22,28 Z"/>
+    <path d="M72,20 L84,4 L92,6 L82,24 Z"/>
+  </g>
+</svg>

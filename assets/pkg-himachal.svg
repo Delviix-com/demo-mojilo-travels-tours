@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Himachal Himalayas Shimla Manali Valley">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#071E3D"/>
+      <stop offset="48%" stop-color="#0F4C97"/>
+      <stop offset="82%" stop-color="#D99B38"/>
+      <stop offset="100%" stop-color="#F6D58E"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.72" cy="0.34" r="0.28">
+      <stop offset="0%" stop-color="#FFF7D6" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#E5B54F" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E5B54F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#DCE8F7"/>
+      <stop offset="100%" stop-color="#7EA4D0"/>
+    </linearGradient>
+    <linearGradient id="pine1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#195E4B"/>
+      <stop offset="100%" stop-color="#08242D"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0.5" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#76B7E5"/>
+      <stop offset="50%" stop-color="#1A6BB8"/>
+      <stop offset="100%" stop-color="#071E3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <rect width="800" height="500" fill="url(#sun)"/>
+  <!-- Distant snow range -->
+  <path d="M0,290 L85,205 L165,245 L255,155 L340,225 L430,130 L525,210 L615,148 L705,215 L800,175 L800,360 L0,360 Z" fill="url(#snow)" opacity="0.92"/>
+  <path d="M255,155 L295,210 L225,235 Z M430,130 L478,202 L405,222 Z M615,148 L660,208 L585,220 Z" fill="#0F4C97" opacity="0.22"/>
+  <!-- Mid pine ridges -->
+  <path d="M0,315 Q140,255 290,300 T580,285 T800,310 L800,440 L0,440 Z" fill="#13455C" opacity="0.85"/>
+  <path d="M0,340 Q180,295 360,345 T720,320 L800,340 L800,500 L0,500 Z" fill="url(#pine1)"/>
+  <!-- Winding Beas river -->
+  <path d="M430,335 C460,360 350,385 390,415 C430,445 310,475 270,500 L445,500 C470,468 525,435 470,405 C425,380 490,355 450,335 Z" fill="url(#river)"/>
+  <!-- Foreground pine silhouettes -->
+  <g fill="#061A26">
+    <path d="M35,500 L55,370 L75,500 Z M70,500 L95,345 L120,500 Z M115,500 L142,380 L168,500 Z M640,500 L668,365 L696,500 Z M690,500 L722,330 L754,500 Z M742,500 L772,385 L802,500 Z"/>
+    <path d="M0,455 Q190,415 320,480 L0,500 Z"/>
+    <path d="M510,500 Q650,425 800,460 L800,500 Z"/>
+  </g>
+  <!-- Subtle valley mist -->
+  <ellipse cx="420" cy="330" rx="280" ry="24" fill="#FFF7D6" opacity="0.18"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Kashmir Dal Lake Shikara Sunrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2E5E"/>
+      <stop offset="55%" stop-color="#4B7BB8"/>
+      <stop offset="85%" stop-color="#E8B968"/>
+      <stop offset="100%" stop-color="#FCE8C0"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5BA73"/>
+      <stop offset="32%" stop-color="#3E6FA8"/>
+      <stop offset="100%" stop-color="#071E3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="290" fill="url(#sky)"/>
+  <circle cx="545" cy="195" r="44" fill="#FFF3CF" opacity="0.88"/>
+  <!-- Zabarwan snow peaks -->
+  <path d="M0,290 L95,188 L195,230 L310,145 L425,218 L540,160 L660,225 L750,175 L800,210 L800,290 Z" fill="#B5CCE6"/>
+  <path d="M0,290 L130,225 L265,260 L410,210 L560,255 L700,215 L800,250 L800,290 Z" fill="#234973" opacity="0.72"/>
+  <!-- Calm mirror Dal Lake -->
+  <rect x="0" y="290" width="800" height="210" fill="url(#lake)"/>
+  <!-- Mountain reflection -->
+  <path d="M0,290 L130,348 L265,315 L410,362 L560,322 L700,355 L800,325 L800,290 Z" fill="#17385E" opacity="0.4"/>
+  <circle cx="545" cy="340" r="24" fill="#FFF3CF" opacity="0.28"/>
+  <!-- Chinar trees & houseboat silhouette on left -->
+  <g fill="#0A2240" opacity="0.85">
+    <rect x="55" y="258" width="120" height="32" rx="4"/>
+    <path d="M45,260 L115,238 L185,260 Z"/>
+    <circle cx="42" cy="250" r="24"/>
+    <circle cx="205" cy="255" r="20"/>
+  </g>
+  <!-- Ornate Shikara Boat in foreground -->
+  <g transform="translate(290, 352)">
+    <!-- Canopy poles -->
+    <rect x="75" y="-26" width="4" height="44" fill="#C89027"/>
+    <rect x="175" y="-26" width="4" height="44" fill="#C89027"/>
+    <!-- Canopy -->
+    <path d="M62,-26 Q127,-42 192,-26 L186,-16 Q127,-28 68,-16 Z" fill="#C89027"/>
+    <path d="M74,-17 L74,10 M180,-17 L180,10" stroke="#FAF7F0" stroke-width="2" opacity="0.75"/>
+    <!-- Boat hull -->
+    <path d="M0,12 C35,28 215,28 275,6 C245,32 190,42 135,42 C72,42 28,32 0,12 Z" fill="#06172E"/>
+    <!-- Boatman silhouette -->
+    <circle cx="222" cy="-2" r="7" fill="#06172E"/>
+    <path d="M214,6 L232,6 L228,24 L214,24 Z" fill="#06172E"/>
+    <line x1="224" y1="12" x2="258" y2="56" stroke="#C89027" stroke-width="2.5"/>
+  </g>
+  <!-- Water ripples -->
+  <g stroke="#FAF7F0" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round">
+    <line x1="280" y1="408" x2="540" y2="408"/>
+    <line x1="330" y1="424" x2="495" y2="424"/>
+    <line x1="510" y1="365" x2="585" y2="365"/>
+  </g>
+</svg>

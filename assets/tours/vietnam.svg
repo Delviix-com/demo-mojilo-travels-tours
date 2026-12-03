@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Vietnam Ha Long Bay Limestone Islands">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E466E"/>
+      <stop offset="65%" stop-color="#76A7C2"/>
+      <stop offset="100%" stop-color="#F7DCAA"/>
+    </linearGradient>
+    <linearGradient id="bay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#36878F"/>
+      <stop offset="100%" stop-color="#0C3847"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#sky)"/>
+  <circle cx="575" cy="185" r="42" fill="#FFF3CC" opacity="0.88"/>
+  <!-- Ha Long Bay Karst Islands -->
+  <path d="M60,310 L90,190 Q130,155 170,195 L205,310 Z" fill="#234F4B"/>
+  <path d="M230,310 L265,155 Q315,120 365,165 L395,310 Z" fill="#1B3E3B"/>
+  <path d="M475,310 L515,215 Q560,185 605,220 L640,310 Z" fill="#2A5C57"/>
+  <rect y="310" width="800" height="190" fill="url(#bay)"/>
+  <!-- Traditional Vietnamese Junk Boat -->
+  <g transform="translate(360, 340)">
+    <path d="M0,30 L125,30 L108,52 L18,52 Z" fill="#4E2E16"/>
+    <path d="M35,28 L35,-36 L98,-12 L88,28 Z" fill="#D98B3A"/>
+    <path d="M45,24 L45,-20 L82,-6 L75,24 Z" fill="#E5A855" opacity="0.7"/>
+  </g>
+</svg>

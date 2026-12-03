@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Divya Saurashtra Somnath and Dwarka Coastal Temple">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071E3D"/>
+      <stop offset="45%" stop-color="#194B8B"/>
+      <stop offset="78%" stop-color="#C89027"/>
+      <stop offset="100%" stop-color="#F8D98A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.28" cy="0.52" r="0.34">
+      <stop offset="0%" stop-color="#FFF5CC"/>
+      <stop offset="35%" stop-color="#E5B54F" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#E5B54F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#134B8A"/>
+      <stop offset="55%" stop-color="#0A2C59"/>
+      <stop offset="100%" stop-color="#05162E"/>
+    </linearGradient>
+    <linearGradient id="temple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7BA68"/>
+      <stop offset="55%" stop-color="#B87D28"/>
+      <stop offset="100%" stop-color="#6F4414"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <rect width="800" height="500" fill="url(#sun)"/>
+  <!-- Sun disc -->
+  <circle cx="220" cy="272" r="56" fill="#FFF3C4" opacity="0.9"/>
+  <!-- Arabian Sea -->
+  <rect x="0" y="325" width="800" height="175" fill="url(#sea)"/>
+  <!-- Sun shimmer on water -->
+  <g fill="#F8D98A" opacity="0.45">
+    <rect x="175" y="338" width="90" height="4" rx="2"/>
+    <rect x="155" y="352" width="130" height="4" rx="2"/>
+    <rect x="188" y="368" width="70" height="3" rx="1.5"/>
+    <rect x="168" y="384" width="105" height="3" rx="1.5"/>
+    <rect x="195" y="402" width="55" height="2.5" rx="1"/>
+  </g>
+  <!-- Coastal promenade wall -->
+  <path d="M320,340 L800,340 L800,500 L260,500 C285,435 305,375 320,340 Z" fill="#0D2547"/>
+  <!-- Somnath / Dwarkadhish Grand Shikhara Silhouette -->
+  <g fill="url(#temple)">
+    <!-- Base platform -->
+    <rect x="380" y="295" width="320" height="48" rx="3"/>
+    <!-- Mandapa domes -->
+    <path d="M405,295 L418,242 L442,216 L466,242 L478,295 Z"/>
+    <path d="M475,295 L492,226 L518,195 L544,226 L560,295 Z"/>
+    <!-- Main Shikhara spire -->
+    <path d="M555,295 L574,178 L595,112 L614,76 L633,112 L654,178 L673,295 Z"/>
+    <!-- Kalash & Dhwaja flag -->
+    <rect x="612" y="42" width="4" height="38" fill="#FFF2C2"/>
+    <path d="M616,44 L668,54 L616,66 Z" fill="#E5B54F"/>
+    <!-- Carved tiers -->
+    <g fill="#5B360E" opacity="0.35">
+      <rect x="572" y="210" width="84" height="4"/>
+      <rect x="580" y="180" width="68" height="4"/>
+      <rect x="588" y="150" width="52" height="4"/>
+      <rect x="420" y="268" width="240" height="4"/>
+    </g>
+  </g>
+  <!-- Gentle foreground waves -->
+  <path d="M0,455 Q120,440 240,455 T480,458 T720,450 L800,455 L800,500 L0,500 Z" fill="#185496" opacity="0.35"/>
+</svg>

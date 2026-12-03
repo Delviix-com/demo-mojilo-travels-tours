@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Royal Rajasthan Udaipur City Palace Sunset">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071E3D"/>
+      <stop offset="48%" stop-color="#1E4D8C"/>
+      <stop offset="82%" stop-color="#D69438"/>
+      <stop offset="100%" stop-color="#FAD48B"/>
+    </linearGradient>
+    <linearGradient id="palace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C879"/>
+      <stop offset="65%" stop-color="#C88B32"/>
+      <stop offset="100%" stop-color="#7B4E17"/>
+    </linearGradient>
+    <linearGradient id="pichola" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C88E40"/>
+      <stop offset="35%" stop-color="#163F73"/>
+      <stop offset="100%" stop-color="#071E3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="330" fill="url(#sky)"/>
+  <circle cx="195" cy="215" r="46" fill="#FFF3C8" opacity="0.9"/>
+  <!-- Aravalli hills -->
+  <path d="M0,330 Q140,260 300,310 T650,285 L800,315 L800,330 Z" fill="#183862" opacity="0.7"/>
+  <!-- Royal Udaipur Palace Complex -->
+  <g fill="url(#palace)">
+    <rect x="255" y="185" width="445" height="145" rx="3"/>
+    <!-- Left chhatri dome -->
+    <rect x="275" y="135" width="60" height="52"/>
+    <path d="M270,135 Q305,92 340,135 Z"/>
+    <rect x="303" y="96" width="4" height="16" fill="#FFF3C8"/>
+    <!-- Central grand dome & towers -->
+    <rect x="395" y="112" width="115" height="75"/>
+    <path d="M405,112 Q452,55 500,112 Z"/>
+    <rect x="450" y="64" width="5" height="18" fill="#FFF3C8"/>
+    <!-- Right jharokha pavilions -->
+    <rect x="565" y="128" width="95" height="58"/>
+    <path d="M568,128 Q612,88 656,128 Z"/>
+    <path d="M665,185 L685,148 L705,185 Z"/>
+    <!-- Illuminated arch windows -->
+    <g fill="#FFF2BF" opacity="0.8">
+      <path d="M292,235 Q305,218 318,235 L318,262 L292,262 Z"/>
+      <path d="M352,235 Q365,218 378,235 L378,262 L352,262 Z"/>
+      <path d="M412,235 Q425,218 438,235 L438,262 L412,262 Z"/>
+      <path d="M472,235 Q485,218 498,235 L498,262 L472,262 Z"/>
+      <path d="M532,235 Q545,218 558,235 L558,262 L532,262 Z"/>
+      <path d="M592,235 Q605,218 618,235 L618,262 L592,262 Z"/>
+      <path d="M438,145 Q452,126 466,145 L466,170 L438,170 Z"/>
+    </g>
+  </g>
+  <!-- Lake Pichola & Reflections -->
+  <rect x="0" y="330" width="800" height="170" fill="url(#pichola)"/>
+  <g fill="#E5B54F" opacity="0.22">
+    <rect x="275" y="345" width="405" height="68" rx="4"/>
+  </g>
+  <g stroke="#FCE8C0" stroke-opacity="0.32" stroke-width="2">
+    <line x1="150" y1="365" x2="245" y2="365"/>
+    <line x1="340" y1="395" x2="610" y2="395"/>
+    <line x1="290" y1="432" x2="560" y2="432"/>
+  </g>
+</svg>

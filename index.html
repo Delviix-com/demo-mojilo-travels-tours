@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mojilo Travels &amp; Tours | Your Trust, Our Journey — Vadodara &amp; Veraval</title>
+  <meta name="description" content="5.0★ Google Rated tour operator in Vadodara & Veraval. Browse Gujarat, Himalayan, Spiritual & International tour packages." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="home">
+  <div id="sharedTopHeader"></div>
+
+  <main>
+    <!-- Auto-Scrolling Minimal Full-Width Hero Slider -->
+    <section class="hero-slider" id="heroSlider" aria-label="Featured Destinations Slider">
+      <div class="hero-slides">
+        <div class="hero-slide is-active">
+          <img src="./assets/hero-backdrop.jpg" alt="Himalayan mountain river valley" class="hero-slide__img" />
+          <div class="hero-slide__scrim"></div>
+        </div>
+        <div class="hero-slide">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Somnath_temple_Gujarat_India.jpg" onerror="this.onerror=null;this.src='./assets/hero-saurashtra.svg'" alt="Somnath Temple Gujarat Coastline" class="hero-slide__img" />
+          <div class="hero-slide__scrim"></div>
+        </div>
+        <div class="hero-slide">
+          <img src="https://images.unsplash.com/photo-1648447898970-ce7c6319eb68?fm=jpg&q=80&w=1800&auto=format&fit=crop" onerror="this.onerror=null;this.src='./assets/hero-international.svg'" alt="Dubai and international escapes" class="hero-slide__img" />
+          <div class="hero-slide__scrim"></div>
+        </div>
+      </div>
+
+      <div class="hero-overlay-inner">
+        <div class="container">
+          <div class="hero-minimal">
+            <span class="hero-minimal__tag">5.0 ★ Google Rated • Vadodara &amp; Veraval</span>
+            <h1 class="hero-minimal__title">Your Trust, Our Journey.</h1>
+            <p class="hero-minimal__sub">Pure Veg &amp; Jain group departures across Gujarat, Himalayas &amp; Global Escapes.</p>
+
+            <form class="hero-search-pill" id="homeSearchForm" role="search">
+              <input type="text" id="homeQuery" placeholder="Search Spiti, Somnath, Kutch, Dubai, Bali..." aria-label="Search destinations" />
+              <select id="homeCategory" aria-label="Select category">
+                <option value="all">All Tours</option>
+                <option value="gujarat">Best Of Gujarat Tours</option>
+                <option value="weekend">Weekend Trip Tours</option>
+                <option value="oneday">One Day Trip Tours</option>
+                <option value="spiti-ladakh">Spiti-Zanskar-Ladakh</option>
+                <option value="himalaya-treks">Trek In Himalaya Tours</option>
+                <option value="spiritual">Yatra Packages Tours</option>
+                <option value="monsoon">Monsoon Tours</option>
+                <option value="international">International Tours</option>
+              </select>
+              <button type="submit" class="btn btn--gold">Explore</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-dots" role="tablist" aria-label="Slide selector">
+        <button type="button" class="slider-dot is-active" aria-label="Slide 1"></button>
+        <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+        <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- 4 Short Highlight Points Below Slider -->
+    <section class="highlights-bar" aria-label="Key Highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <div class="highlight-item__icon highlight-item__icon--green">✓</div>
+          <div>
+            <strong>Pure Veg &amp; Jain</strong>
+            <span>Homely meals everywhere</span>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-item__icon highlight-item__icon--gold">₹</div>
+          <div>
+            <strong>₹2,000 Token Lock</strong>
+            <span>Or 24h ₹0 seat hold</span>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-item__icon highlight-item__icon--blue">✈</div>
+          <div>
+            <strong>Multi-City Boarding</strong>
+            <span>Vadodara, Ahmedabad, Veraval</span>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-item__icon highlight-item__icon--rose">★</div>
+          <div>
+            <strong>5.0 ★ Google Rated</strong>
+            <span>5,000+ happy travelers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Trending Destinations (4 Desktop Cards + Horizontal Scroll) -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Experience Our</span>
+            <h2 class="section-title">Trending destinations</h2>
+          </div>
+          <a href="./tours.html" class="btn btn--outline btn--sm">View All →</a>
+        </div>
+
+        <div class="rail-wrap">
+          <button type="button" class="rail-nav-btn rail-nav-btn--prev is-hidden" aria-label="Scroll left">‹</button>
+          <div class="rail-track" id="homeTrendingRail"></div>
+          <button type="button" class="rail-nav-btn rail-nav-btn--next" aria-label="Scroll right">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Mid-Page "Let's Make Your Dream Trip" Banner (Reference Layout) -->
+    <section class="section--compact" style="padding-top:0;">
+      <div class="container">
+        <div class="dream-banner">
+          <img src="https://images.unsplash.com/photo-1670923331633-be262e035a9a?fm=jpg&q=80&w=1600&auto=format&fit=crop" onerror="this.onerror=null;this.src='./assets/hero-saurashtra.svg'" alt="" class="dream-banner__bg" aria-hidden="true" />
+          <div class="dream-banner__content">
+            <span>Tailor-Made Family &amp; Corporate Holidays</span>
+            <h2>Let’s Make Your Dream Trip</h2>
+            <p>Choose your dates, Pure Veg / Jain hotel tier, and departure hub — get an instant budget estimate in 30 seconds.</p>
+            <a href="./custom-trip.html" class="btn btn--gold">Customize Trip →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Popular Categories: Category-Wise Horizontal Scrolling Rows -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:24px;">
+          <div>
+            <span class="eyebrow">Curated Collections</span>
+            <h2 class="section-title">Popular Categories</h2>
+          </div>
+          <a href="./tours.html" class="btn btn--outline btn--sm">Browse Full Directory</a>
+        </div>
+
+        <div id="homeCategoryRows"></div>
+      </div>
+    </section>
+
+    <!-- 4. Our Travel Reels (Instagram Reels Showcase + Interactive Modal Player) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Real Trip Stories</span>
+            <h2 class="section-title">Our Travel Reels</h2>
+          </div>
+          <a href="https://www.instagram.com/mojilotravels/" target="_blank" rel="noopener noreferrer" class="btn btn--ig btn--sm">
+            Follow @mojilotravels ↗
+          </a>
+        </div>
+
+        <div class="reels-grid" id="homeReelsRow"></div>
+      </div>
+    </section>
+
+    <!-- 5. Verified 5.0★ Google Reviews With Trip Photos -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">5.0 ★ Google Rated • Traveler Moments</span>
+            <h2 class="section-title">Loved by Families Across Gujarat</h2>
+          </div>
+          <a href="./about.html" class="btn btn--outline btn--sm">About Us &amp; Branches →</a>
+        </div>
+        <div class="grid-3">
+          <article class="review-photo-card">
+            <div class="review-photo-card__media">
+              <img src="./assets/cards/1.png" alt="Dwarka Somnath Gir Yatra" loading="lazy" />
+              <span class="review-photo-card__tag">Divine Gujarat • 4N/5D</span>
+            </div>
+            <div class="review-photo-card__body">
+              <div class="review-photo-card__user">
+                <div style="display:flex;align-items:center;gap:9px;">
+                  <span class="review-avatar">KP</span>
+                  <div>
+                    <strong style="display:block;font-size:13px;color:var(--navy);">Krunal &amp; Family</strong>
+                    <span style="font-size:11px;color:var(--muted);">Vadodara • Saurashtra Yatra</span>
+                  </div>
+                </div>
+                <span style="color:var(--gold);font-size:13px;">★★★★★</span>
+              </div>
+              <p style="margin:0;font-size:12.5px;color:var(--muted);line-height:1.55;">“Pure veg &amp; Jain meals, lift-equipped stays for parents, and warm Veraval coordinator care throughout Dwarka &amp; Somnath.”</p>
+              <div class="review-photo-card__foot">
+                <span>Verified Google Review</span>
+                <a href="./tour.html?slug=divya-gujarat" style="color:var(--sapphire);font-weight:600;">View Tour →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-photo-card">
+            <div class="review-photo-card__media">
+              <img src="./assets/cards/21.png" alt="Shimla Manali Amritsar Group Tour" loading="lazy" />
+              <span class="review-photo-card__tag">Summer Hills • 7N/8D</span>
+            </div>
+            <div class="review-photo-card__body">
+              <div class="review-photo-card__user">
+                <div style="display:flex;align-items:center;gap:9px;">
+                  <span class="review-avatar">MP</span>
+                  <div>
+                    <strong style="display:block;font-size:13px;color:var(--navy);">Maitri Patel</strong>
+                    <span style="font-size:11px;color:var(--muted);">Ahmedabad • Himachal Group</span>
+                  </div>
+                </div>
+                <span style="color:var(--gold);font-size:13px;">★★★★★</span>
+              </div>
+              <p style="margin:0;font-size:12.5px;color:var(--muted);line-height:1.55;">“Unbeatable ₹13,500 Himachal group tour! On-time transfers, energetic trip captain, homely veg food, and transparent pricing.”</p>
+              <div class="review-photo-card__foot">
+                <span>Verified Google Review</span>
+                <a href="./tour.html?slug=shimla-manali-amritsar" style="color:var(--sapphire);font-weight:600;">View Tour →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-photo-card">
+            <div class="review-photo-card__media">
+              <img src="./assets/cards/26.png" alt="Kedarnath & Do Dham Yatra" loading="lazy" />
+              <span class="review-photo-card__tag">Kedarnath &amp; Do Dham • 6N/7D</span>
+            </div>
+            <div class="review-photo-card__body">
+              <div class="review-photo-card__user">
+                <div style="display:flex;align-items:center;gap:9px;">
+                  <span class="review-avatar">RS</span>
+                  <div>
+                    <strong style="display:block;font-size:13px;color:var(--navy);">Rajesh Shah</strong>
+                    <span style="font-size:11px;color:var(--muted);">Veraval • Uttarakhand Yatra</span>
+                  </div>
+                </div>
+                <span style="color:var(--gold);font-size:13px;">★★★★★</span>
+              </div>
+              <p style="margin:0;font-size:12.5px;color:var(--muted);line-height:1.55;">“Nature-friendly hospitality, smooth Tourist Care registration help, and zero stress on our Kedarnath &amp; Badrinath yatra.”</p>
+              <div class="review-photo-card__foot">
+                <span>Verified Google Review</span>
+                <a href="./tour.html?slug=kedarnath-do-dham" style="color:var(--sapphire);font-weight:600;">View Tour →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Photo Showcase + Frequently Asked Traveler Questions -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Good To Know Before You Travel</span>
+            <h2 class="section-title">Travel Stories &amp; Quick FAQs</h2>
+          </div>
+          <a href="./contact.html" class="btn btn--outline btn--sm">Vadodara &amp; Veraval Desks →</a>
+        </div>
+
+        <div class="home-info-layout">
+          <div class="home-photo-card">
+            <img src="./assets/cards/1.png" onerror="this.onerror=null;this.src='./assets/hero-backdrop.jpg'" alt="Mojilo Travels Dwarka Somnath and Himalayan Yatra" loading="lazy" />
+            <div class="home-photo-card__overlay">
+              <span class="badge badge--gold" style="align-self:flex-start;">5.0 ★ Google Rated • Vadodara &amp; Veraval</span>
+              <h3>Pure Veg &amp; Jain Journeys Built Around Your Family</h3>
+              <p>From Saurashtra Jyotirlinga yatras to Himalayan escapes, travel stress-free with lift-vetted stays and transparent fares.</p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;">
+                <a href="./custom-trip.html" class="btn btn--gold btn--sm">Plan Custom Trip</a>
+                <a href="tel:+919537035333" class="btn btn--whatsapp btn--sm">+91 95370 35333</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-box">
+            <h3 style="margin:0 0 12px;font-size:16px;font-weight:700;color:var(--navy);">Frequently Asked Traveler Questions</h3>
+            <div class="itinerary-list" id="homeFaqList">
+              <div class="day-card">
+                <button type="button" class="day-trigger" aria-expanded="true">
+                  <span>Which cities can we board Mojilo group tours from?</span>
+                  <span class="day-toggle">−</span>
+                </button>
+                <div class="day-panel">Most domestic and Himalayan circuits support boarding from Vadodara, Ahmedabad, Veraval (for Saurashtra hubs), Surat, Rajkot, and Ex-Delhi joins. Exact pickup points show on each tour detail page.</div>
+              </div>
+              <div class="day-card">
+                <button type="button" class="day-trigger" aria-expanded="false">
+                  <span>How do the ₹2,000 Token Lock &amp; 24h Seat Hold work?</span>
+                  <span class="day-toggle">+</span>
+                </button>
+                <div class="day-panel" hidden>Reserve any fixed batch by locking your seat for ₹2,000/person or holding it for 24 hours at ₹0. Log in with your 10-digit mobile number to view or upgrade holds in My Account.</div>
+              </div>
+              <div class="day-card">
+                <button type="button" class="day-trigger" aria-expanded="false">
+                  <span>Can we request Jain / Swaminarayan food or ground-floor rooms?</span>
+                  <span class="day-toggle">+</span>
+                </button>
+                <div class="day-panel" hidden>Yes! Save your meal preference (Pure Veg, Strict Jain, or Swaminarayan) and Senior-Citizen Priority Assistance toggle inside your Account Profile so every trip coordinator receives it automatically.</div>
+              </div>
+              <div class="day-card">
+                <button type="button" class="day-trigger" aria-expanded="false">
+                  <span>Can I book only a cab, Tempo Traveller, train or flight ticket?</span>
+                  <span class="day-toggle">+</span>
+                </button>
+                <div class="day-panel" hidden>Yes! Visit our <a href="./tickets.html" style="color:var(--sapphire);font-weight:600;text-decoration:underline;">Tickets &amp; Fleet Desk</a> to get instant WhatsApp quotes for Dzire, Innova Crysta, 17/26-seater Tempo Travellers, train tickets, and flights.</div>
+              </div>
+              <div class="day-card">
+                <button type="button" class="day-trigger" aria-expanded="false">
+                  <span>Do you customize private family or corporate group trips?</span>
+                  <span class="day-toggle">+</span>
+                </button>
+                <div class="day-panel" hidden>Yes — use the <a href="./custom-trip.html" style="color:var(--sapphire);font-weight:600;text-decoration:underline;">Custom Trip Builder</a> for an instant 3-tier budget estimate, or contact our Vadodara desk for custom Innova/Tempo/Bus itineraries.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Reel Player Modal -->
+  <div class="modal-backdrop" id="reelModal" role="dialog" aria-modal="true" aria-label="Travel Reel Player" hidden>
+    <div class="modal-card modal-card--reel">
+      <button type="button" class="modal-x" id="reelCloseBtn" aria-label="Close reel">✕</button>
+      <div class="reel-player-media">
+        <div id="reelEmbedWrap" class="reel-iframe-wrap" hidden></div>
+        <img id="reelPlayerImg" src="" alt="" />
+        <div class="reel-player-progress"><span></span></div>
+        <div class="reel-card__overlay">
+          <span class="reel-card__tag" id="reelPlayerTag">Reel</span>
+          <div style="margin-top:auto;">
+            <h3 id="reelPlayerTitle" style="margin:0 0 6px;font-family:var(--font-display);font-size:1.15rem;"></h3>
+            <p id="reelPlayerCaption" style="margin:0 0 12px;font-size:0.82rem;color:rgba(255,255,255,0.88);"></p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a href="./tour.html" id="reelTourLink" class="btn btn--gold btn--sm">View This Tour</a>
+              <a href="https://www.instagram.com/mojilotravels/" target="_blank" rel="noopener noreferrer" class="btn btn--ig btn--sm">@mojilotravels</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

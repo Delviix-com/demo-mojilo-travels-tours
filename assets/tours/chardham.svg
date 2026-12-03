@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Uttarakhand Char Dham Sacred Himalayan Shrines">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2447"/>
+      <stop offset="52%" stop-color="#2260A8"/>
+      <stop offset="90%" stop-color="#E8B25D"/>
+      <stop offset="100%" stop-color="#FCE8BF"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0.5" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#9BD4EC"/>
+      <stop offset="100%" stop-color="#144E82"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0,295 L120,140 L250,225 L395,95 L535,215 L680,130 L800,245 L800,500 L0,500 Z" fill="#DDE9F7"/>
+  <path d="M0,335 Q210,275 410,335 T800,310 L800,500 L0,500 Z" fill="#1D4A3F"/>
+  <!-- Holy Alaknanda River -->
+  <path d="M370,335 C420,375 300,425 360,500 L500,500 C460,425 530,375 445,335 Z" fill="url(#river)"/>
+  <!-- Badrinath style colourful shrine -->
+  <g transform="translate(275, 228)">
+    <rect x="0" y="95" width="210" height="52" fill="#F2E4C9"/>
+    <rect x="45" y="65" width="120" height="34" fill="#E39D3E"/>
+    <path d="M55,65 L75,26 L105,8 L135,26 L155,65 Z" fill="#C89027"/>
+    <rect x="85" y="108" width="40" height="39" rx="18" fill="#8C2D2D"/>
+    <rect x="103" y="-8" width="4" height="18" fill="#FFF2C2"/>
+  </g>
+</svg>

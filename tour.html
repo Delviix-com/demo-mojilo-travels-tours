@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tour Details | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Complete tour overview, departure cities, batch dates, day-by-day itinerary, PDF download, and instant booking." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="tours" data-page="tour-detail">
+  <div id="sharedTopHeader"></div>
+
+  <main class="container" style="padding-bottom:44px;">
+    <!-- Print-Only PDF Brochure Header -->
+    <div class="print-header">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="./assets/mojilo-logo.jpg" alt="Mojilo Logo" />
+        <div>
+          <strong style="font-size:1.15rem;color:#1b4d8e;">MOJILO TRAVELS &amp; TOURS</strong>
+          <div style="font-size:0.8rem;color:#555;">Your Trust, Our Journey. • mojilotravels.com</div>
+        </div>
+      </div>
+      <div style="text-align:right;font-size:0.78rem;color:#333;">
+        <div><strong>Call / WhatsApp:</strong> +91 95370 35333 / +91 86909 01018</div>
+        <div>Vadodara Head Office &amp; Veraval Saurashtra Hub</div>
+      </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb no-print" aria-label="Breadcrumb">
+      <a href="./index.html">Home</a><span>/</span>
+      <a href="./tours.html">Tours</a><span>/</span>
+      <a href="./tours.html" id="crumbCategory">Category</a><span>/</span>
+      <strong id="crumbTitle" style="color:var(--navy);">Tour Details</strong>
+    </nav>
+
+    <!-- 1. Full-Width Responsive Image Slider Banner -->
+    <section class="detail-slider" id="detailSlider" aria-label="Tour Photo Slider">
+      <div class="detail-slides" id="detailSlides"></div>
+      <div class="detail-slider__scrim"></div>
+      <div class="detail-slider__badges">
+        <span class="detail-slider__pill" id="sliderDurationPill">5D-4N</span>
+        <span class="detail-slider__pill detail-slider__pill--blue" id="sliderTypePill">Pure Veg &amp; Jain Friendly</span>
+      </div>
+      <button type="button" class="slider-arrow slider-arrow--prev no-print" id="detailSlidePrev" aria-label="Previous image">‹</button>
+      <button type="button" class="slider-arrow slider-arrow--next no-print" id="detailSlideNext" aria-label="Next image">›</button>
+      <div class="detail-slider__dots no-print" id="detailSlideDots"></div>
+    </section>
+
+    <!-- 2. Two-Column Detail Body + Sticky BOOK YOUR TRIP Sidebar -->
+    <div class="detail-layout">
+      <!-- Left Main Content Column -->
+      <div class="detail-main">
+        <!-- Title & Route Card -->
+        <section class="detail-box">
+          <div class="detail-title-head">
+            <div>
+              <h1 id="detailTitle">Tour Title</h1>
+              <p class="detail-route-line">
+                <span aria-hidden="true">📍</span>
+                <span id="detailRoute">Route details</span>
+              </p>
+            </div>
+            <button type="button" class="btn btn--outline btn--sm no-print" id="saveWishlistBtn">♡ Save Tour</button>
+          </div>
+        </section>
+
+        <!-- About Card with Read More -->
+        <section class="detail-box">
+          <h2>About</h2>
+          <p id="detailOverview" class="about-text-clamp is-clamped"></p>
+          <button type="button" class="read-more-btn no-print" id="aboutReadMoreBtn">Read More</button>
+        </section>
+
+        <!-- 4 Quick Fact Tiles -->
+        <section class="facts-grid-4" aria-label="Quick Tour Facts">
+          <div class="fact-tile-center">
+            <div class="fact-tile-center__icon">🗓</div>
+            <span>Duration</span>
+            <strong id="factDuration">—</strong>
+          </div>
+          <div class="fact-tile-center">
+            <div class="fact-tile-center__icon" style="background:var(--sapphire-soft);color:var(--sapphire);">⛰</div>
+            <span>Difficulty / Pace</span>
+            <strong id="factPace">—</strong>
+          </div>
+          <div class="fact-tile-center">
+            <div class="fact-tile-center__icon" style="background:var(--gold-soft);color:var(--gold);">☀</div>
+            <span>Best Season</span>
+            <strong id="factSeason">—</strong>
+          </div>
+          <div class="fact-tile-center">
+            <div class="fact-tile-center__icon" style="background:var(--pine-soft);color:var(--pine);">📍</div>
+            <span>Region</span>
+            <strong id="factRegion">—</strong>
+          </div>
+          <div class="fact-tile-center">
+            <div class="fact-tile-center__icon" style="background:var(--sapphire-soft);color:var(--sapphire);">🏨</div>
+            <span>Stay Type</span>
+            <strong id="factStay">—</strong>
+          </div>
+          <div class="fact-tile-center">
+            <div class="fact-tile-center__icon" style="background:var(--pine-soft);color:var(--pine);">🥗</div>
+            <span>Dining</span>
+            <strong id="factMeals">—</strong>
+          </div>
+        </section>
+
+        <!-- Departure City, Transport & Available Dates Card -->
+        <section class="detail-box no-print">
+          <h2>Departure City</h2>
+          <div class="dep-cards-grid" id="detailDepCards"></div>
+
+          <span class="sub-label">Travelling Options</span>
+          <div class="pill-row" id="detailTransportPills">
+            <button type="button" class="date-pill is-active" data-transport="AC Pushback / Tempo">AC Bus / Tempo</button>
+            <button type="button" class="date-pill" data-transport="Train + Local AC Cab">Train + AC Cab</button>
+            <button type="button" class="date-pill" data-transport="Private Innova / Ertiga">Private Cab</button>
+          </div>
+
+          <span class="sub-label">Available Dates</span>
+          <div class="pill-row" id="detailYearPills" style="margin-bottom:8px;"></div>
+          <div class="pill-row" id="detailBatchPills"></div>
+
+          <span class="sub-label">Room Sharing Option</span>
+          <div class="pill-row" id="detailSharingPills">
+            <button type="button" class="date-pill is-active" data-side-share="Quad">Quad Sharing (Base)</button>
+            <button type="button" class="date-pill" data-side-share="Triple">Triple (+₹1,000/p)</button>
+            <button type="button" class="date-pill" data-side-share="Twin">Twin / Couple (+₹2,200/p)</button>
+          </div>
+        </section>
+
+        <!-- Itinerary Card with Get PDF & Expand All -->
+        <section class="detail-box" id="sec-itinerary">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+            <h2 style="margin:0;">Itinerary</h2>
+            <div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn--primary btn--sm" id="downloadPdfHeroBtn">Get PDF</button>
+              <button type="button" class="btn btn--outline btn--sm" id="detailExpandAll">Expand All</button>
+            </div>
+          </div>
+          <div class="itinerary-list" id="detailItinerary"></div>
+        </section>
+
+        <!-- More Information Tabbed Card -->
+        <section class="detail-box" id="sec-more-info">
+          <h2>More Information</h2>
+          <div class="info-tabs no-print" role="tablist" aria-label="More Tour Information">
+            <button type="button" class="info-tab-btn is-active" data-info-tab="cost">Package Cost</button>
+            <button type="button" class="info-tab-btn" data-info-tab="attractions">Main Attractions</button>
+            <button type="button" class="info-tab-btn" data-info-tab="carry">Things to Carry</button>
+            <button type="button" class="info-tab-btn" data-info-tab="cancel">Cancellation Policy</button>
+            <button type="button" class="info-tab-btn" data-info-tab="incexc">Inclusion &amp; Exclusion</button>
+            <button type="button" class="info-tab-btn" data-info-tab="faqs">FAQs</button>
+          </div>
+
+          <div id="infoPanelCost" data-info-panel="cost"></div>
+          <div id="infoPanelAttractions" data-info-panel="attractions" hidden>
+            <ul class="bullet-list" id="detailHighlights"></ul>
+          </div>
+          <div id="infoPanelCarry" data-info-panel="carry" hidden>
+            <ul class="bullet-list" id="detailCarry"></ul>
+          </div>
+          <div id="infoPanelCancel" data-info-panel="cancel" hidden>
+            <ul class="bullet-list">
+              <li><strong>30+ days prior to departure:</strong> 90% refund or 100% free transfer to any future Mojilo batch.</li>
+              <li><strong>15–29 days prior to departure:</strong> 50% cancellation charge (or reschedule with nominal supplier diff).</li>
+              <li><strong>Within 14 days of departure:</strong> Token amount / flight &amp; hotel retention applies as per actuals.</li>
+              <li><strong>24-Hour Free Hold:</strong> ₹0 hold seats auto-release if not locked within 24 hours with zero penalty.</li>
+            </ul>
+          </div>
+          <div id="infoPanelIncExc" data-info-panel="incexc" hidden>
+            <div class="inc-exc-grid">
+              <div>
+                <h3 style="margin:0 0 8px;font-size:0.92rem;color:var(--pine);">Inclusions</h3>
+                <ul class="inc-list" id="detailInclusions"></ul>
+              </div>
+              <div>
+                <h3 style="margin:0 0 8px;font-size:0.92rem;color:var(--coral);">Exclusions</h3>
+                <ul class="exc-list" id="detailExclusions"></ul>
+              </div>
+            </div>
+          </div>
+          <div id="infoPanelFaqs" data-info-panel="faqs" hidden>
+            <div class="itinerary-list" id="detailFaqs"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Sticky Sidebar Column -->
+      <aside class="booking-sidebar-col no-print" aria-label="Booking and Queries">
+        <div class="booking-sidebar-sticky">
+          <!-- Still Got Queries Mini Card (Matching Reference Image) -->
+          <div class="support-mini-card">
+            <h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 3C6.48 3 2 6.82 2 11.5c0 2.38 1.15 4.53 3 6.08V21l3.64-1.82c1.05.28 2.18.44 3.36.44 5.52 0 10-3.82 10-8.5S17.52 3 12 3zm-4 9.5a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm4 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm4 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+              </svg>
+              Still Got Queries?
+            </h3>
+            <div class="support-mini-btns">
+              <a href="#" id="miniQueryWa" target="_blank" rel="noopener noreferrer" class="support-pill support-pill--wa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12.04 2.5A9.5 9.5 0 0 0 3.8 16.75L2.5 21.5l4.9-1.28A9.5 9.5 0 1 0 12.04 2.5Z" stroke="currentColor" stroke-width="1.95" stroke-linejoin="round"/>
+                  <path d="M9.1 8.4c-.2-.45-.41-.46-.6-.47h-.51c-.18 0-.47.07-.72.34-.25.27-.95.92-.95 2.25s.97 2.61 1.11 2.79c.14.18 1.88 3 4.64 4.08 2.29.9 2.76.72 3.26.67.5-.04 1.6-.65 1.83-1.28.22-.63.22-1.17.16-1.28-.07-.12-.25-.18-.52-.32-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.47.14-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.14-.59-1.46-.83-1.99Z" fill="currentColor"/>
+                </svg>
+                WhatsApp
+              </a>
+              <button type="button" id="openCallbackBtn" class="support-pill support-pill--call">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  <polyline points="15 3 21 3 21 9"/><line x1="14" x2="21" y1="10" y2="3"/>
+                </svg>
+                Call Back
+              </button>
+              <a href="./custom-trip.html" class="support-pill support-pill--plan">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/>
+                </svg>
+                Plan trip
+              </a>
+            </div>
+          </div>
+
+          <!-- BOOK YOUR TRIP Card -->
+          <div class="book-widget" id="bookTripCard">
+            <div class="book-widget__head">
+              <div>
+                <small>BOOK YOUR TRIP</small>
+                <strong id="sideBookTitle">Tour Name</strong>
+              </div>
+              <div class="book-widget__price-pill" id="sidePerPersonBadge">₹9,990 /person</div>
+            </div>
+
+            <div class="book-widget__body">
+              <div class="summary-kv">
+                <div class="summary-kv__row"><span>Departure City</span><strong id="sumDepCity">—</strong></div>
+                <div class="summary-kv__row"><span>Tour Date</span><strong id="sumBatchDate">—</strong></div>
+                <div class="summary-kv__row"><span>Duration</span><strong id="sumDuration">—</strong></div>
+                <div class="summary-kv__row"><span>Room &amp; Transport</span><strong id="sumConfig">—</strong></div>
+                <div class="summary-kv__row">
+                  <span>Travellers</span>
+                  <div class="stepper">
+                    <button type="button" id="sideMinus" aria-label="Decrease travelers">−</button>
+                    <input type="number" id="sidePax" value="2" readonly />
+                    <button type="button" id="sidePlus" aria-label="Increase travelers">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <span class="sub-label" style="margin:0;">Select Payment Mode</span>
+              <div class="paymode-stack">
+                <button type="button" class="paymode-item is-active" data-side-mode="full">
+                  <div><strong>Pay Full Amount</strong><span>100% confirmed seat</span></div>
+                  <span class="paymode-amt" id="amtFull">₹0</span>
+                </button>
+                <button type="button" class="paymode-item" data-side-mode="token">
+                  <div><strong>Pay Partial (₹2,000 Token/p)</strong><span>Pay remaining before departure</span></div>
+                  <span class="paymode-amt" id="amtToken">₹0</span>
+                </button>
+                <button type="button" class="paymode-item" data-side-mode="hold">
+                  <div><strong>Book Now, Pay Later</strong><span>Free 24-hour tentative hold</span></div>
+                  <span class="paymode-amt">₹0 now</span>
+                </button>
+              </div>
+
+              <ul class="trust-checks">
+                <li>✓ Pure Veg &amp; Jain Hospitality Included</li>
+                <li>✓ Instant Booking Reference in Your Account</li>
+                <li>✓ Dedicated Vadodara &amp; Veraval Support</li>
+              </ul>
+
+              <button type="button" class="btn btn--whatsapp btn--full btn--lg" id="sideLockBtn">
+                Proceed to Book
+              </button>
+
+              <div class="ref-alert" id="sideRefAlert" hidden></div>
+
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                <button type="button" class="btn btn--outline btn--sm" id="downloadPdfSideBtn">Get PDF</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm" id="sideWaBtn">WhatsApp Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Recommended Trips Horizontal Rail -->
+    <section class="section related-section" style="padding-bottom:0;">
+      <div style="text-align:center;margin-bottom:18px;">
+        <h2 class="section-title">Recommended Trips</h2>
+        <p class="section-sub" style="margin-inline:auto;">Discover more curated journeys with Pure Veg &amp; Jain comfort.</p>
+      </div>
+      <div class="rail-wrap">
+        <button type="button" class="rail-nav-btn rail-nav-btn--prev" aria-label="Scroll left">‹</button>
+        <div class="rail-track" id="relatedToursGrid"></div>
+        <button type="button" class="rail-nav-btn rail-nav-btn--next" aria-label="Scroll right">›</button>
+      </div>
+      <div style="text-align:center;margin-top:16px;">
+        <a href="./tours.html" class="btn btn--outline btn--sm">View All Trips</a>
+      </div>
+    </section>
+
+    <!-- Bottom Dark Navy CTA Strip -->
+    <section class="bottom-cta-strip no-print">
+      <div>
+        <h3>Let’s Plan Your Next Adventure</h3>
+        <p>Need custom departure dates, private Innova Crysta, or group discounts? Talk to our Gujarat travel experts.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="./custom-trip.html" class="btn btn--outline btn--sm">Plan Custom Trip</a>
+        <a href="https://wa.me/919537035333?text=Namaste%20Mojilo%20Travels!%20I%20would%20like%20to%20chat%20with%20an%20expert." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">Chat with Expert</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Request Call Back Modal -->
+  <div class="modal-backdrop" id="callbackModal" role="dialog" aria-modal="true" aria-labelledby="cbModalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-x" id="cbCloseBtn" aria-label="Close callback form">✕</button>
+      <span class="badge badge--soft-blue">Quick Expert Assistance</span>
+      <h2 id="cbModalTitle" style="margin:8px 0 6px;font-family:var(--font-display);color:var(--navy);">Request a Call Back</h2>
+      <p style="margin:0 0 14px;font-size:0.86rem;color:var(--muted);">Our Vadodara / Veraval travel specialist will call you within 15 minutes (Mon–Sun, 9:30 AM – 8:30 PM).</p>
+
+      <form id="callbackForm" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="form-field">
+          <label for="cbName">Your Name</label>
+          <input type="text" id="cbName" class="input-ctl" placeholder="e.g., Jayesh Patel" required />
+        </div>
+        <div class="form-field">
+          <label for="cbPhone">Mobile Number (+91)</label>
+          <input type="tel" id="cbPhone" class="input-ctl" placeholder="10-digit mobile number" maxlength="10" required />
+        </div>
+        <div class="form-field">
+          <label for="cbSlot">Preferred Time</label>
+          <select id="cbSlot" class="input-ctl">
+            <option value="Immediately">Call Immediately</option>
+            <option value="Morning (9:30 AM – 1:00 PM)">Morning (9:30 AM – 1:00 PM)</option>
+            <option value="Afternoon (1:00 PM – 5:00 PM)">Afternoon (1:00 PM – 5:00 PM)</option>
+            <option value="Evening (5:00 PM – 8:30 PM)">Evening (5:00 PM – 8:30 PM)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Request Call Back</button>
+        <a href="tel:+919537035333" class="btn btn--outline btn--full">Or Call +91 95370 35333 Directly</a>
+      </form>
+      <div class="ref-alert" id="cbSuccessMsg" hidden style="margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <nav class="tour-mobile-sticky-bar no-print" id="tourMobileStickyBar" aria-label="Tour Quick Booking Bar"></nav>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Baku Azerbaijan Flame Towers and Caspian Bay">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071936"/>
+      <stop offset="60%" stop-color="#1A4B88"/>
+      <stop offset="100%" stop-color="#D99B4E"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6C86E"/>
+      <stop offset="50%" stop-color="#D96B43"/>
+      <stop offset="100%" stop-color="#1E3C72"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="345" fill="url(#sky)"/>
+  <!-- Flame Towers Trio -->
+  <path d="M270,345 Q280,155 325,85 Q348,185 338,345 Z" fill="url(#flame)"/>
+  <path d="M355,345 Q372,115 415,52 Q438,165 425,345 Z" fill="url(#flame)"/>
+  <path d="M442,345 Q455,155 495,95 Q515,190 505,345 Z" fill="url(#flame)"/>
+  <!-- Old City Maiden Tower hint -->
+  <rect x="135" y="245" width="58" height="100" fill="#B58E5A"/>
+  <!-- Caspian Sea Promenade -->
+  <rect y="345" width="800" height="155" fill="#0B274C"/>
+  <g stroke="#F6C86E" stroke-opacity="0.4" stroke-width="2.5">
+    <line x1="295" y1="382" x2="485" y2="382"/>
+    <line x1="335" y1="412" x2="445" y2="412"/>
+  </g>
+</svg>

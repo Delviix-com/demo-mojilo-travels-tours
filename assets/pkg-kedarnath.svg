@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Kedarnath and Do Dham Himalayan Yatra">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061730"/>
+      <stop offset="50%" stop-color="#134582"/>
+      <stop offset="88%" stop-color="#D7A146"/>
+      <stop offset="100%" stop-color="#FCE7B2"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#C8DCF2"/>
+      <stop offset="100%" stop-color="#3E618C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Towering Kedarnath Peak Backdrop -->
+  <path d="M0,330 L120,190 L215,245 L335,105 L400,62 L465,108 L575,235 L685,175 L800,295 L800,500 L0,500 Z" fill="url(#peak)"/>
+  <path d="M400,62 L455,155 L380,210 L335,105 Z" fill="#0F4C97" opacity="0.2"/>
+  <!-- Valley flanks -->
+  <path d="M0,290 L250,365 L0,435 Z" fill="#173859"/>
+  <path d="M800,285 L540,365 L800,445 Z" fill="#112C48"/>
+  <!-- Morning valley mist -->
+  <ellipse cx="400" cy="332" rx="340" ry="38" fill="#FFF7E2" opacity="0.35"/>
+  <!-- Stone Kedarnath Shrine -->
+  <g transform="translate(310, 228)">
+    <!-- Platform -->
+    <rect x="0" y="142" width="180" height="40" fill="#3B424D"/>
+    <rect x="-15" y="176" width="210" height="22" fill="#2A3038"/>
+    <!-- Mandapa & Garbhagriha -->
+    <rect x="26" y="88" width="128" height="56" fill="#5D646E"/>
+    <path d="M46,88 L56,42 L90,14 L124,42 L134,88 Z" fill="#6F7682"/>
+    <!-- Wooden / golden roof cap (Amalaka) -->
+    <ellipse cx="90" cy="14" rx="18" ry="6" fill="#C89027"/>
+    <rect x="88" y="-6" width="4" height="20" fill="#E5B54F"/>
+    <!-- Arch doorway -->
+    <path d="M74,144 L74,110 Q90,94 106,110 L106,144 Z" fill="#1A1F26"/>
+    <!-- Glowing temple lamps -->
+    <circle cx="62" cy="128" r="4" fill="#FFD97D"/>
+    <circle cx="118" cy="128" r="4" fill="#FFD97D"/>
+  </g>
+  <!-- Prayer flag garland -->
+  <path d="M60,360 Q400,415 740,355" stroke="#E5B54F" stroke-width="2" fill="none" opacity="0.7"/>
+  <!-- Foreground stone path -->
+  <path d="M0,450 L360,410 L440,410 L800,455 L800,500 L0,500 Z" fill="#0B1B30"/>
+</svg>

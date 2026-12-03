@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Kerala Alleppey Backwaters Houseboat">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E5A8A"/>
+      <stop offset="65%" stop-color="#87C4D8"/>
+      <stop offset="100%" stop-color="#FAE2B0"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3C8D8D"/>
+      <stop offset="100%" stop-color="#0D3C47"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="295" fill="url(#sky)"/>
+  <circle cx="595" cy="215" r="42" fill="#FFF4C8" opacity="0.9"/>
+  <path d="M0,295 Q200,255 400,290 T800,280 L800,295 Z" fill="#1E5E45"/>
+  <rect y="295" width="800" height="205" fill="url(#lagoon)"/>
+  <!-- Coconut palm silhouettes -->
+  <g fill="#123C2C">
+    <path d="M55,295 Q85,180 120,105" stroke="#123C2C" stroke-width="10" fill="none"/>
+    <path d="M120,105 Q65,80 35,120 Q85,112 120,105 Q160,72 195,112 Q155,105 120,105 Q130,152 170,175 Q130,132 120,105 Z"/>
+    <path d="M735,295 Q705,190 675,120" stroke="#123C2C" stroke-width="10" fill="none"/>
+    <path d="M675,120 Q625,95 595,135 Q645,126 675,120 Q720,90 755,128 Q715,120 675,120 Z"/>
+  </g>
+  <!-- Kettuvallam Wooden Houseboat -->
+  <g transform="translate(230, 322)">
+    <path d="M0,36 Q140,68 300,34 L275,64 Q145,82 25,62 Z" fill="#3D2614"/>
+    <path d="M45,36 Q155,-34 255,36 Z" fill="#B58442"/>
+    <rect x="85" y="16" width="120" height="20" rx="3" fill="#FFF2CE" opacity="0.82"/>
+  </g>
+</svg>

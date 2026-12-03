@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Jibhi Pine Valley and Chandratal Crescent Lake">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D366B"/>
+      <stop offset="65%" stop-color="#4B88C7"/>
+      <stop offset="100%" stop-color="#DCEBF8"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2792B8"/>
+      <stop offset="100%" stop-color="#0E4466"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0,280 L140,145 L280,225 L430,115 L575,205 L700,138 L800,215 L800,360 L0,360 Z" fill="#A9C4DC"/>
+  <path d="M0,300 Q220,255 440,305 T800,285 L800,500 L0,500 Z" fill="#215B4D"/>
+  <!-- Crescent Chandratal Lake -->
+  <path d="M120,385 Q400,315 690,395 Q420,465 120,385 Z" fill="url(#lake)"/>
+  <!-- Prayer flags -->
+  <path d="M60,340 Q400,375 740,330" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+  <g opacity="0.88">
+    <rect x="210" y="352" width="16" height="12" fill="#2A6FBB"/>
+    <rect x="255" y="356" width="16" height="12" fill="#FFFFFF"/>
+    <rect x="300" y="359" width="16" height="12" fill="#D94B4B"/>
+    <rect x="345" y="361" width="16" height="12" fill="#189D4E"/>
+    <rect x="390" y="361" width="16" height="12" fill="#E5B54F"/>
+  </g>
+</svg>

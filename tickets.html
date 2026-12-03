@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tickets &amp; Private Fleet Rentals | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Book Tempo Travellers, Innova Crysta, domestic & international flights, confirmed train berths, and AC Volvo buses with Mojilo Travels." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="tickets">
+  <div id="sharedTopHeader"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge badge--gold">Vadodara &amp; Veraval Dispatch Desk • Open 9:30 AM – 8:30 PM</span>
+      <h1>Tickets &amp; Private Fleet Rentals</h1>
+      <p>Instant WhatsApp quotes for sanitized AC cabs, Tempo Travellers, airfares, confirmed train berths, and luxury group coaches.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="tickets-layout">
+        <!-- Left: Updated Interactive Multi-Tab Booking Form -->
+        <div class="detail-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+            <div class="desk-tabs" role="tablist" style="margin-bottom:0;">
+              <button type="button" class="desk-tab is-active" data-ticket-tab="taxi">Taxi &amp; Tempo</button>
+              <button type="button" class="desk-tab" data-ticket-tab="flight">Flights</button>
+              <button type="button" class="desk-tab" data-ticket-tab="train">Trains</button>
+              <button type="button" class="desk-tab" data-ticket-tab="bus">AC Bus &amp; Coach</button>
+            </div>
+            <div class="trip-mode-bar" role="group" aria-label="Journey Type">
+              <button type="button" class="trip-mode-btn is-active" data-trip-mode="Round Trip">Round Trip</button>
+              <button type="button" class="trip-mode-btn" data-trip-mode="One Way">One Way</button>
+            </div>
+          </div>
+
+          <div style="margin-bottom:16px;">
+            <span class="sub-label" style="margin-top:0;">Popular Quick Routes</span>
+            <div class="pill-row" id="tkQuickRoutes">
+              <button type="button" class="date-pill" data-qfrom="Vadodara" data-qto="Somnath – Dwarka – Diu">Vadodara → Saurashtra</button>
+              <button type="button" class="date-pill" data-qfrom="Ahmedabad" data-qto="Mount Abu – Udaipur">Ahmedabad → Mount Abu</button>
+              <button type="button" class="date-pill" data-qfrom="Veraval" data-qto="Sasan Gir – Somnath – Diu">Veraval → Gir &amp; Diu</button>
+              <button type="button" class="date-pill" data-qfrom="Vadodara" data-qto="Statue of Unity (Ekta Nagar)">Vadodara → SOU</button>
+            </div>
+          </div>
+
+          <form id="ticketsPageForm" style="display:flex;flex-direction:column;gap:15px;">
+            <div class="route-swap-row">
+              <div class="form-field">
+                <label for="tkFrom">From / Pickup City</label>
+                <input type="text" id="tkFrom" class="input-ctl" required />
+              </div>
+              <button type="button" class="swap-btn" id="tkSwapBtn" title="Swap From & To" aria-label="Swap Pickup and Drop">⇄</button>
+              <div class="form-field">
+                <label for="tkTo">Drop / Destination</label>
+                <input type="text" id="tkTo" class="input-ctl" required />
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="form-field">
+                <label for="tkDate">Departure Date</label>
+                <input type="date" id="tkDate" class="input-ctl" required />
+              </div>
+              <div class="form-field" id="tkReturnWrap">
+                <label for="tkReturnDate">Return Date</label>
+                <input type="date" id="tkReturnDate" class="input-ctl" />
+              </div>
+              <div class="form-field">
+                <label for="tkPax">Total Passengers</label>
+                <input type="number" id="tkPax" class="input-ctl" min="1" max="120" value="4" required />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field">
+                <label for="tkOption" id="tkOptLabel">Select Vehicle</label>
+                <select id="tkOption" class="input-ctl"></select>
+              </div>
+              <div class="form-field">
+                <label for="tkGuestPhone">Your WhatsApp Number (optional)</label>
+                <input type="tel" id="tkGuestPhone" class="input-ctl" placeholder="+91 98XXX XXXXX" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="tkNotes">Pickup Point / Special Requests</label>
+              <input type="text" id="tkNotes" class="input-ctl" placeholder="e.g., Akshar Pavallion pickup, senior citizen seat, luggage rack..." />
+            </div>
+
+            <div style="background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:15px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
+              <div style="flex:1;min-width:240px;">
+                <span style="font-size:0.7rem;font-weight:700;color:var(--sapphire);text-transform:uppercase;letter-spacing:0.05em;">Instant Formatted Quote Request</span>
+                <p id="tkPreview" style="margin:4px 0 0;font-size:0.84rem;color:var(--text);"></p>
+              </div>
+              <button type="submit" class="btn btn--whatsapp btn--lg">Get Quote on WhatsApp</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Fleet & Direct Desk Support Panel -->
+        <aside style="display:flex;flex-direction:column;gap:16px;">
+          <div class="detail-box">
+            <span class="badge badge--soft-blue">Clean &amp; GPS-Tracked</span>
+            <h2 style="margin-top:8px;">Available Fleet Capacity</h2>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="fleet-list-item"><div><strong>Sedan (Dzire / Etios)</strong><div style="font-size:0.75rem;color:var(--muted);">Airport &amp; couple drops</div></div><span class="badge badge--gold">4 Seats</span></div>
+              <div class="fleet-list-item"><div><strong>Ertiga / Carens</strong><div style="font-size:0.75rem;color:var(--muted);">Budget family pilgrimages</div></div><span class="badge badge--gold">6+1 Seats</span></div>
+              <div class="fleet-list-item"><div><strong>Innova Crysta</strong><div style="font-size:0.75rem;color:var(--muted);">Senior-citizen highway comfort</div></div><span class="badge badge--gold">7+1 Seats</span></div>
+              <div class="fleet-list-item"><div><strong>AC Tempo Traveller</strong><div style="font-size:0.75rem;color:var(--muted);">Pushback seats + luggage carrier</div></div><span class="badge badge--soft-blue">17 / 26 Seats</span></div>
+              <div class="fleet-list-item"><div><strong>AC Luxury Bus / Volvo</strong><div style="font-size:0.75rem;color:var(--muted);">Weddings, corporate &amp; colleges</div></div><span class="badge badge--soft-blue">35 / 45 Seats</span></div>
+            </div>
+          </div>
+
+          <div class="detail-box" style="background:linear-gradient(135deg,#10233e,#1b4d8e);color:#fff;">
+            <span class="badge badge--gold">Direct Dispatch</span>
+            <h2 style="color:#fff;margin-top:8px;">Need Urgent Booking?</h2>
+            <p style="margin:0 0 14px;font-size:0.86rem;opacity:0.88;">Speak directly with our Vadodara or Veraval desk for same-day cab dispatch or last-minute train/flight fares.</p>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <a href="tel:+919537035333" class="btn btn--gold btn--full">Call +91 95370 35333</a>
+              <a href="tel:+918690901018" class="btn btn--outline btn--full" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.35);">Call +91 86909 01018</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

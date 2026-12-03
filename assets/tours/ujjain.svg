@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mahakaleshwar Ujjain and Omkareshwar Jyotirlinga">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192854"/>
+      <stop offset="55%" stop-color="#C96D4B"/>
+      <stop offset="100%" stop-color="#FBE0A3"/>
+    </linearGradient>
+    <linearGradient id="shipra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8A45C"/>
+      <stop offset="40%" stop-color="#224C7E"/>
+      <stop offset="100%" stop-color="#091D38"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="335" fill="url(#sky)"/>
+  <circle cx="595" cy="215" r="46" fill="#FFF3C6" opacity="0.9"/>
+  <!-- Ghats steps -->
+  <rect x="0" y="295" width="800" height="45" fill="#9E6E3B"/>
+  <!-- Mahakal Spire -->
+  <g fill="#E6B260">
+    <rect x="160" y="230" width="290" height="68"/>
+    <path d="M180,230 L205,150 L235,122 L265,150 L290,230 Z"/>
+    <path d="M295,230 L322,115 L355,66 L388,115 L415,230 Z"/>
+    <rect x="353" y="40" width="4" height="28" fill="#FFF3C6"/>
+  </g>
+  <rect y="335" width="800" height="165" fill="url(#shipra)"/>
+  <!-- Glowing Ghat Diyas -->
+  <g fill="#FFE187">
+    <circle cx="145" cy="332" r="4"/><circle cx="215" cy="332" r="4"/><circle cx="285" cy="332" r="4"/>
+    <circle cx="355" cy="332" r="4"/><circle cx="425" cy="332" r="4"/><circle cx="495" cy="332" r="4"/>
+  </g>
+</svg>

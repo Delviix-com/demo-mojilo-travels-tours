@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800" role="img" aria-label="International Skylines and Turquoise Island Waters">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#071B36"/>
+      <stop offset="52%" stop-color="#134A8A"/>
+      <stop offset="88%" stop-color="#D49D4C"/>
+      <stop offset="100%" stop-color="#FAE2B4"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E6A99"/>
+      <stop offset="100%" stop-color="#06172F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="520" fill="url(#sky)"/>
+  <circle cx="1220" cy="245" r="78" fill="#FFF3CF" opacity="0.88"/>
+  <!-- Island karst hills left -->
+  <path d="M0,520 L0,350 Q120,250 240,360 Q360,260 470,410 L590,520 Z" fill="#133A5C" opacity="0.82"/>
+  <!-- Modern skyline right -->
+  <g fill="#081C38">
+    <rect x="780" y="340" width="85" height="180"/>
+    <rect x="885" y="275" width="95" height="245"/>
+    <path d="M1040,520 L1056,285 L1074,175 L1085,72 L1090,32 L1095,72 L1106,175 L1124,285 L1140,520 Z"/>
+    <rect x="1185" y="255" width="95" height="265"/>
+    <rect x="1305" y="295" width="110" height="225"/>
+  </g>
+  <g fill="#F6D58E" opacity="0.65">
+    <rect x="902" y="305" width="60" height="4"/>
+    <rect x="902" y="328" width="60" height="4"/>
+    <rect x="1202" y="285" width="60" height="4"/>
+    <rect x="1202" y="310" width="60" height="4"/>
+    <rect x="1072" y="240" width="36" height="4"/>
+    <rect x="1064" y="295" width="52" height="4"/>
+  </g>
+  <rect y="520" width="1600" height="280" fill="url(#sea)"/>
+  <g stroke="#FCE8C0" stroke-opacity="0.3" stroke-width="3">
+    <line x1="200" y1="590" x2="480" y2="590"/>
+    <line x1="1040" y1="575" x2="1140" y2="575"/>
+    <line x1="1055" y1="620" x2="1125" y2="620"/>
+    <line x1="870" y1="645" x2="990" y2="645"/>
+  </g>
+</svg>

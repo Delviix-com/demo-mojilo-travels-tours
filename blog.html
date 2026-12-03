@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Blog &amp; Destination Guides | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Read practical guides for Dwarka-Somnath senior yatras, Spiti acclimatization, White Rann dates, and Pure Veg international travel." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="blog">
+  <div id="sharedTopHeader"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge badge--gold">Travel Journal &amp; Tips</span>
+      <h1>Mojilo Travel Blog</h1>
+      <p>Insider route guides, Pure Veg &amp; Jain dining tips, packing checklists, and seasonal advice from our Vadodara &amp; Veraval planners.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="tab-strip" style="margin-bottom:22px;" role="tablist" aria-label="Filter blog articles">
+        <button type="button" class="chip-btn is-active" data-blog-cat="all">All Articles</button>
+        <button type="button" class="chip-btn" data-blog-cat="Saurashtra & Spiritual">Saurashtra &amp; Spiritual</button>
+        <button type="button" class="chip-btn" data-blog-cat="Himalayan Guides">Himalayan Guides</button>
+        <button type="button" class="chip-btn" data-blog-cat="International">International</button>
+        <button type="button" class="chip-btn" data-blog-cat="Packing & Tips">Packing &amp; Tips</button>
+      </div>
+
+      <div class="grid-3" id="blogGrid"></div>
+    </div>
+  </main>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Tour Packages | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Browse 25 curated Indian and International tour packages from Vadodara, Ahmedabad, Veraval and Delhi." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="tours">
+  <div id="sharedTopHeader"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge badge--gold">25 Curated Indian &amp; International Tours</span>
+      <h1>Explore All Tour Packages</h1>
+      <p>Select any tour to view its complete day-by-day itinerary, inclusions, PDF brochure, and mobile-account seat lock.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="filter-toolbar">
+        <div class="filter-chips" role="tablist" aria-label="Filter by category">
+          <button type="button" class="chip-btn is-active" data-dir-cat="all">All Tours</button>
+          <button type="button" class="chip-btn" data-dir-cat="gujarat">Best Of Gujarat</button>
+          <button type="button" class="chip-btn" data-dir-cat="weekend">Weekend Trips</button>
+          <button type="button" class="chip-btn" data-dir-cat="oneday">One Day Trips</button>
+          <button type="button" class="chip-btn" data-dir-cat="spiti-ladakh">Spiti-Zanskar-Ladakh</button>
+          <button type="button" class="chip-btn" data-dir-cat="himalaya-treks">Trek In Himalaya</button>
+          <button type="button" class="chip-btn" data-dir-cat="spiritual">Yatra Packages</button>
+          <button type="button" class="chip-btn" data-dir-cat="monsoon">Monsoon Tours</button>
+          <button type="button" class="chip-btn" data-dir-cat="international">International</button>
+        </div>
+
+        <button type="button" class="mobile-filter-toggle" id="mobileFilterToggle">Filters &amp; Sort ▾</button>
+
+        <div class="filter-controls is-collapsed-mobile" id="dirFilterControls">
+          <input type="text" id="dirSearch" class="input-ctl" placeholder="Search Kutch, Spiti, Kedarnath, Dubai, Bali..." aria-label="Search tours" />
+          <select id="dirDeparture" class="input-ctl" aria-label="Filter by departure city">
+            <option value="all">Any Departure City</option>
+            <option value="Ex-Vadodara">Ex-Vadodara</option>
+            <option value="Ex-Ahmedabad">Ex-Ahmedabad</option>
+            <option value="Ex-Veraval">Ex-Veraval</option>
+            <option value="Ex-Delhi">Ex-Delhi</option>
+          </select>
+          <select id="dirBudget" class="input-ctl" aria-label="Max budget">
+            <option value="0">Any Budget</option>
+            <option value="10000">Under ₹10,000</option>
+            <option value="20000">Under ₹20,000</option>
+            <option value="50000">Under ₹50,000</option>
+          </select>
+          <select id="dirSort" class="input-ctl" aria-label="Sort tours">
+            <option value="recommended">Recommended</option>
+            <option value="price-asc">Price Low–High</option>
+            <option value="price-desc">Price High–Low</option>
+            <option value="duration-asc">Shortest Duration</option>
+          </select>
+          <button type="button" class="btn btn--outline btn--sm" id="dirResetBtn">Reset</button>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:8px;">
+        <span id="dirCountLabel" style="font-size:0.86rem;font-weight:600;color:var(--muted);"></span>
+        <a href="./custom-trip.html" style="font-size:0.85rem;font-weight:700;color:var(--sapphire);">Customize Your Own Trip →</a>
+      </div>
+
+      <div class="tours-grid" id="toursDirectoryGrid"></div>
+
+      <div id="dirEmptyState" hidden style="text-align:center;padding:42px 20px;background:#fff;border:1px dashed var(--border-strong);border-radius:16px;">
+        <h3 style="margin:0 0 8px;font-family:var(--font-display);">No matching tours found</h3>
+        <p style="margin:0 0 14px;color:var(--muted);">Try clearing your filters or ask our team to build a custom package.</p>
+        <button type="button" class="btn btn--primary" id="dirEmptyReset">Show All 25 Tours</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

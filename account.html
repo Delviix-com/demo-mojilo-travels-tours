@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Account &amp; Bookings | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Log in with your mobile number to view and manage tour bookings, download booking vouchers, manage saved tours, and update traveler profile." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="account">
+  <div id="sharedTopHeader"></div>
+
+  <main class="section" id="accountRoot">
+    <div class="container">
+      <!-- Signed Out Gate -->
+      <div id="accountGuestGate" class="detail-box" style="max-width:520px;margin:20px auto;text-align:center;" hidden>
+        <img src="./assets/mojilo-logo.jpg" alt="Mojilo Crest" style="width:74px;height:74px;border-radius:50%;border:2px solid var(--gold);margin:0 auto 12px;" />
+        <span class="badge badge--soft-blue">Traveler Account</span>
+        <h1 style="margin:10px 0 6px;font-family:var(--font-display);font-size:1.65rem;color:var(--navy);">Access Your Bookings</h1>
+        <p style="margin:0 0 18px;color:var(--muted);font-size:0.92rem;">Sign in using your 10-digit mobile number to view trips, download receipts, upgrade 24-hour holds, and manage traveler preferences.</p>
+        <button type="button" class="btn btn--primary btn--lg" id="accountGateLoginBtn">Login with Mobile Number</button>
+      </div>
+
+      <!-- Logged In Traveler Portal -->
+      <div id="accountLoggedView" hidden style="display:flex;flex-direction:column;gap:20px;">
+        <!-- Top Hero Banner -->
+        <div class="detail-box acc-hero-banner">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div id="accAvatar" class="acc-avatar-badge">MJ</div>
+            <div>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="badge badge--gold" id="accBookingCount">0 Bookings</span>
+                <span class="acc-verified-chip">✓ Verified Mobile</span>
+              </div>
+              <h1 id="accGreeting" style="margin:6px 0 2px;font-family:var(--font-display);font-size:1.48rem;">Welcome</h1>
+              <p id="accSub" style="margin:0;opacity:0.86;font-size:0.84rem;"></p>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="./tours.html" class="btn btn--gold btn--sm">+ Book New Tour</a>
+            <a href="./custom-trip.html" class="btn btn--outline btn--sm" style="background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.3);color:#fff;">Custom Trip</a>
+            <button type="button" class="btn btn--outline btn--sm" id="accountLogoutBtn">Logout</button>
+          </div>
+        </div>
+
+        <!-- Incomplete Profile Alert -->
+        <div class="ref-alert" id="accIncompleteBanner" hidden style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--gold-soft);border-color:rgba(200,144,39,0.4);color:#8a5d0c;">
+          <span><strong>Complete your traveler profile:</strong> Add your full name, email, emergency contact &amp; ID note for faster e-vouchers.</span>
+          <button type="button" class="btn btn--gold btn--sm" id="accCompleteNowBtn">Complete Profile →</button>
+        </div>
+
+        <!-- 4 Summary KPI Tiles -->
+        <div class="acc-kpi-grid">
+          <div class="acc-kpi">
+            <div class="acc-kpi__head"><span>Total Bookings</span><i class="acc-kpi__icon acc-kpi__icon--blue">🧳</i></div>
+            <strong id="kpiTotalBk">0</strong>
+          </div>
+          <div class="acc-kpi">
+            <div class="acc-kpi__head"><span>Confirmed / Token</span><i class="acc-kpi__icon acc-kpi__icon--green">✓</i></div>
+            <strong id="kpiConfirmedBk" style="color:var(--pine);">0</strong>
+          </div>
+          <div class="acc-kpi">
+            <div class="acc-kpi__head"><span>24h Seat Holds</span><i class="acc-kpi__icon acc-kpi__icon--gold">⏱</i></div>
+            <strong id="kpiHoldBk" style="color:var(--gold);">0</strong>
+          </div>
+          <div class="acc-kpi">
+            <div class="acc-kpi__head"><span>Saved Tours</span><i class="acc-kpi__icon acc-kpi__icon--rose">♥</i></div>
+            <strong id="kpiSavedBk" style="color:var(--sapphire);">0</strong>
+          </div>
+        </div>
+
+        <!-- Flush 2-Column Dashboard: Left Main Tabs + Content | Right Sticky Traveler Summary -->
+        <div class="acc-dashboard-grid">
+          <!-- Left Main Column -->
+          <div style="display:flex;flex-direction:column;gap:16px;min-width:0;">
+            <div class="acc-tabs-bar">
+              <div class="tab-strip" role="tablist" aria-label="Account Sections">
+                <button type="button" class="chip-btn is-active" data-acc-tab="bookings">My Bookings</button>
+                <button type="button" class="chip-btn" data-acc-tab="wishlist">Saved Tours</button>
+                <button type="button" class="chip-btn" data-acc-tab="profile">Edit Personal Details</button>
+              </div>
+            </div>
+
+            <!-- Tab 1: My Bookings -->
+            <section data-acc-panel="bookings" style="display:flex;flex-direction:column;gap:14px;">
+              <div class="acc-filter-toolbar">
+                <div class="tab-strip" aria-label="Filter bookings by status">
+                  <button type="button" class="chip-btn is-active" data-bk-filter="all">All</button>
+                  <button type="button" class="chip-btn" data-bk-filter="confirmed">Confirmed / Token</button>
+                  <button type="button" class="chip-btn" data-bk-filter="hold">24h Seat Hold</button>
+                  <button type="button" class="chip-btn" data-bk-filter="cancelled">Cancelled</button>
+                </div>
+                <input type="search" id="accBookingSearch" class="acc-search-input" placeholder="Search Ref ID or Tour..." aria-label="Search bookings" />
+              </div>
+
+              <div id="accBookingsList" style="display:flex;flex-direction:column;gap:14px;"></div>
+            </section>
+
+            <!-- Tab 2: Saved Wishlist -->
+            <section data-acc-panel="wishlist" hidden>
+              <div class="acc-wishlist-grid" id="accWishlistGrid"></div>
+            </section>
+
+            <!-- Tab 3: Complete Traveler Profile Form -->
+            <section data-acc-panel="profile" hidden>
+              <form class="detail-box" id="accountProfileForm" style="display:flex;flex-direction:column;gap:16px;">
+                <div>
+                  <h2 style="margin:0 0 4px;">Personal &amp; Traveler Details</h2>
+                  <p style="margin:0;font-size:0.84rem;color:var(--muted);">Keep these details updated for instant temple passes, Gir/Rann permits, and e-vouchers.</p>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label for="profName">Full Name</label>
+                    <input type="text" id="profName" class="input-ctl" placeholder="e.g., Ujas Darji" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="profPhone">Mobile Number (Verified)</label>
+                    <input type="tel" id="profPhone" class="input-ctl" readonly style="background:var(--bg);" />
+                  </div>
+                  <div class="form-field">
+                    <label for="profEmail">Email Address</label>
+                    <input type="email" id="profEmail" class="input-ctl" placeholder="you@example.com" />
+                  </div>
+                  <div class="form-field">
+                    <label for="profCity">Preferred Boarding City</label>
+                    <select id="profCity" class="input-ctl">
+                      <option value="Vadodara">Vadodara</option>
+                      <option value="Ahmedabad">Ahmedabad</option>
+                      <option value="Veraval">Veraval</option>
+                      <option value="Surat">Surat</option>
+                      <option value="Rajkot">Rajkot</option>
+                      <option value="Mumbai">Mumbai</option>
+                      <option value="Delhi">Delhi</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="profEmergency">Emergency Contact Number</label>
+                    <input type="tel" id="profEmergency" class="input-ctl" placeholder="+91 98XXX XXXXX" />
+                  </div>
+                  <div class="form-field">
+                    <label for="profMeal">Default Meal Preference</label>
+                    <select id="profMeal" class="input-ctl">
+                      <option value="Pure Veg">100% Pure Veg</option>
+                      <option value="Jain">Strict Jain (No Onion/Garlic/Root)</option>
+                      <option value="Swaminarayan">Swaminarayan</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="profIdRef">ID Proof (for Permits)</label>
+                    <select id="profIdType" class="input-ctl">
+                      <option value="Aadhaar Card">Aadhaar Card</option>
+                      <option value="Passport">Passport (International)</option>
+                      <option value="Driving License">Driving License</option>
+                      <option value="Voter ID">Voter ID</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="profIdNum">ID Last 4 Digits / Note</label>
+                    <input type="text" id="profIdNum" class="input-ctl" maxlength="20" placeholder="e.g., XXXX-4829" />
+                  </div>
+                </div>
+
+                <label class="acc-check-row">
+                  <input type="checkbox" id="profSenior" />
+                  <span>Include Senior-Citizen Priority Assistance (Lift-equipped rooms &amp; relaxed Darshan pacing)</span>
+                </label>
+
+                <div class="form-field">
+                  <label for="profNotes">Special Travel / Room / Dietary Notes</label>
+                  <input type="text" id="profNotes" class="input-ctl" placeholder="e.g., Ground floor room preferred, low-spice meals, pushback seat..." />
+                </div>
+
+                <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                  <button type="submit" class="btn btn--primary">Save Account Details</button>
+                  <div class="ref-alert" id="profSavedMsg" hidden style="margin:0;">✓ Profile updated successfully!</div>
+                </div>
+              </form>
+            </section>
+          </div>
+
+          <!-- Right Sticky Traveler Profile & Quick Help Sidebar (Aligned Flush With Top!) -->
+          <aside class="acc-sidebar-col">
+            <div class="detail-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <h2 style="margin:0;font-size:1.05rem;">Traveler Details</h2>
+                <button type="button" class="btn btn--outline btn--sm" id="accEditProfileQuick">Edit Profile</button>
+              </div>
+              <div class="acc-progress-wrap">
+                <div class="acc-progress-meta">
+                  <span>Profile Completion</span>
+                  <strong id="accProfilePct">50%</strong>
+                </div>
+                <div class="acc-progress-bar"><span id="accProfileBar" style="width:50%;"></span></div>
+              </div>
+              <div id="accProfileSummary"></div>
+            </div>
+
+            <div class="detail-box">
+              <h2 style="margin:0 0 10px;font-size:1.02rem;">Quick Travel Services</h2>
+              <div class="acc-quick-links">
+                <a href="./tickets.html" class="acc-quick-link"><span>🚕</span><div><strong>Book Cab / Tempo / Tickets</strong><small>Dzire, Innova Crysta, Flights &amp; Trains</small></div></a>
+                <a href="./custom-trip.html" class="acc-quick-link"><span>🧭</span><div><strong>Custom Itinerary Builder</strong><small>Family, couple &amp; senior-friendly routes</small></div></a>
+              </div>
+            </div>
+
+            <div class="detail-box" style="background:linear-gradient(135deg,#10233e,#1b4d8e);color:#fff;">
+              <span class="badge badge--gold">Mon–Sun • 9:30 AM – 8:30 PM</span>
+              <h2 style="color:#fff;margin:8px 0 6px;font-size:1.04rem;">Trip Help Desk</h2>
+              <p style="margin:0 0 12px;font-size:0.82rem;opacity:0.88;">Need to change departure city, add Jain meal requests, or upgrade room sharing?</p>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <a href="https://wa.me/919537035333?text=Namaste%20Mojilo%20Travels!%20I%20need%20help%20with%20my%20booking." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm btn--full">WhatsApp Support</a>
+                <a href="tel:+919537035333" class="btn btn--gold btn--sm btn--full">Call +91 95370 35333</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Booking E-Voucher / Receipt Modal -->
+  <div class="modal-backdrop" id="voucherModal" role="dialog" aria-modal="true" aria-labelledby="voucherModalTitle" hidden>
+    <div class="modal-card modal-card--wide">
+      <button type="button" class="modal-x" id="voucherCloseBtn" aria-label="Close voucher">✕</button>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:2px solid var(--sapphire);margin-bottom:16px;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <img src="./assets/mojilo-logo.jpg" alt="Mojilo Logo" style="width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);" />
+          <div>
+            <strong style="display:block;font-family:var(--font-display);font-size:1.05rem;color:var(--navy);">MOJILO TRAVELS &amp; TOURS</strong>
+            <span style="font-size:0.76rem;color:var(--muted);">Your Trust, Our Journey. • Booking Confirmation Receipt</span>
+          </div>
+        </div>
+        <span class="badge badge--green" id="vStatusBadge">Confirmed</span>
+      </div>
+
+      <h2 id="voucherModalTitle" style="margin:0 0 12px;font-family:var(--font-display);font-size:1.25rem;color:var(--navy);">Tour Voucher</h2>
+      <div id="voucherDetailsGrid" class="booking-meta-grid" style="margin-bottom:16px;"></div>
+
+      <div style="background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:12px 14px;font-size:0.83rem;color:var(--muted);margin-bottom:16px;" id="voucherTravelerNote"></div>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="btn btn--primary btn--sm" id="voucherPrintBtn">Print / Save PDF</button>
+        <a href="#" id="voucherWaBtn" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">Send Voucher on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

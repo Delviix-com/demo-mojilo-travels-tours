@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Spiti Valley Key Monastery High Himalayas">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2B5C"/>
+      <stop offset="65%" stop-color="#3E7EC2"/>
+      <stop offset="100%" stop-color="#B9D9F4"/>
+    </linearGradient>
+    <linearGradient id="cliff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A88663"/>
+      <stop offset="100%" stop-color="#4A3828"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Barren high-altitude Spiti peaks -->
+  <path d="M0,320 L130,155 L260,235 L420,105 L560,210 L690,130 L800,230 L800,500 L0,500 Z" fill="#6E5A49"/>
+  <path d="M420,105 L475,180 L385,200 Z M690,130 L740,190 L660,200 Z" fill="#FFFFFF" opacity="0.8"/>
+  <!-- Key Monastery Hilltop -->
+  <path d="M180,500 L290,220 L485,220 L615,500 Z" fill="url(#cliff)"/>
+  <g fill="#F8F5EE">
+    <rect x="305" y="195" width="165" height="34" rx="2"/>
+    <rect x="325" y="168" width="125" height="30" rx="2"/>
+    <rect x="350" y="142" width="76" height="28" rx="2"/>
+  </g>
+  <g fill="#9E2A2B">
+    <rect x="305" y="191" width="165" height="6"/>
+    <rect x="325" y="164" width="125" height="6"/>
+    <rect x="350" y="138" width="76" height="6"/>
+  </g>
+  <!-- Spiti River winding below -->
+  <path d="M0,430 Q180,390 360,445 T800,420 L800,500 L0,500 Z" fill="#3D7BAE"/>
+</svg>

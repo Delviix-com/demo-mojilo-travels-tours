@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery | Mojilo Travels &amp; Tours</title>
+  <meta name="description" content="Explore scenic photos from Mojilo Travels & Tours across Saurashtra, Kutch, Himachal, Ladakh, Kedarnath, Kerala, Dubai, Vietnam and Bali." />
+  <link rel="icon" type="image/jpeg" href="./assets/mojilo-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-nav="gallery">
+  <div id="sharedTopHeader"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge badge--gold">Visual Journey</span>
+      <h1>Mojilo Destination Gallery</h1>
+      <p>Tap any destination frame for fullscreen view — from Gujarat’s White Rann &amp; Somnath to Himalayan passes and international horizons.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="tab-strip" style="margin-bottom:20px;" role="tablist" aria-label="Filter gallery by destination">
+        <button type="button" class="chip-btn is-active" data-gal-cat="all">All Moments</button>
+        <button type="button" class="chip-btn" data-gal-cat="Saurashtra & Gujarat">Saurashtra &amp; Gujarat</button>
+        <button type="button" class="chip-btn" data-gal-cat="Himalayas">Himalayas</button>
+        <button type="button" class="chip-btn" data-gal-cat="Spiritual">Spiritual Yatras</button>
+        <button type="button" class="chip-btn" data-gal-cat="India Domestic">India Domestic</button>
+        <button type="button" class="chip-btn" data-gal-cat="International">International</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </main>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-backdrop" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Gallery Lightbox" hidden>
+    <div class="modal-card modal-card--wide" style="background:var(--navy);color:#fff;padding:16px;">
+      <button type="button" class="modal-x" id="lbClose" aria-label="Close lightbox">✕</button>
+      <img id="lbImg" src="" alt="" style="width:100%;max-height:70vh;object-fit:contain;border-radius:12px;" />
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap;">
+        <strong id="lbTitle" style="font-family:var(--font-display);"></strong>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn--outline btn--sm" id="lbPrev">‹ Prev</button>
+          <button type="button" class="btn btn--outline btn--sm" id="lbNext">Next ›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sharedFooter"></div>
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Saputara Misty Hills and Dang Waterfalls">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E4A6B"/>
+      <stop offset="60%" stop-color="#76A7B8"/>
+      <stop offset="100%" stop-color="#EBF4F0"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D7559"/>
+      <stop offset="100%" stop-color="#123D31"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="620" cy="120" r="46" fill="#FFF7D6" opacity="0.82"/>
+  <path d="M0,260 Q170,155 340,240 T690,200 L800,235 L800,500 L0,500 Z" fill="#3B7A69" opacity="0.65"/>
+  <path d="M0,315 Q200,235 420,305 T800,280 L800,500 L0,500 Z" fill="url(#hills)"/>
+  <!-- Gira Waterfall ribbons -->
+  <g fill="#E6F5FA" opacity="0.9">
+    <path d="M210,278 Q220,340 205,405 L242,405 Q250,340 236,278 Z"/>
+    <path d="M256,284 Q264,342 252,405 L278,405 Q286,342 274,284 Z"/>
+  </g>
+  <!-- Misty lake pool -->
+  <ellipse cx="245" cy="412" rx="115" ry="22" fill="#9BD1E0" opacity="0.65"/>
+  <ellipse cx="520" cy="340" rx="260" ry="26" fill="#FFFFFF" opacity="0.22"/>
+  <!-- Cable car ropeway hint -->
+  <line x1="420" y1="185" x2="770" y2="120" stroke="#14293A" stroke-width="2" opacity="0.6"/>
+  <rect x="570" y="148" width="22" height="18" rx="4" fill="#C89027"/>
+</svg>

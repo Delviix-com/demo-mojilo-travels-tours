@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Dholavira Road to Heaven Causeway">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#113F7A"/>
+      <stop offset="55%" stop-color="#538FC4"/>
+      <stop offset="100%" stop-color="#F7D89E"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A8CBE3"/>
+      <stop offset="100%" stop-color="#22558C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="270" fill="url(#sky)"/>
+  <circle cx="400" cy="215" r="42" fill="#FFF7D6" opacity="0.9"/>
+  <rect y="270" width="800" height="230" fill="url(#water)"/>
+  <!-- Road to Heaven Causeway vanishing into horizon -->
+  <path d="M392,270 L408,270 L570,500 L230,500 Z" fill="#3B424E"/>
+  <path d="M398,270 L402,270 L405,500 L395,500 Z" fill="#E5B54F" stroke-dasharray="18 14"/>
+  <!-- Causeway guardrails -->
+  <line x1="392" y1="270" x2="230" y2="500" stroke="#F8F5EE" stroke-width="4"/>
+  <line x1="408" y1="270" x2="570" y2="500" stroke="#F8F5EE" stroke-width="4"/>
+  <!-- Ancient Dholavira sandstone walls silhouette on left -->
+  <g fill="#8F673B" opacity="0.88">
+    <rect x="45" y="250" width="120" height="26"/>
+    <rect x="68" y="232" width="76" height="20"/>
+    <rect x="650" y="254" width="110" height="22"/>
+  </g>
+</svg>
